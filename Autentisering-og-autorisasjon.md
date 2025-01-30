@@ -1,7 +1,7 @@
 Dette er en forenklet utgave av [guiden på Altinn docs](https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-systemproviders/) som beskriver hvordan sluttbrukersystemer (f.eks. lønns- og personalsystemer) kan 
-Registrere systemet sitt i Altinn.
-Opprette systembrukerforespørsel på vegne av sluttbrukeren.
-Autentisere seg som systembrukeren til sluttbrukeren.
+1. Registrere systemet sitt i Altinn.
+2. Opprette systembrukerforespørsel på vegne av sluttbrukeren.
+3. Autentisere seg som systembrukeren til sluttbrukeren.
 
 Alle disse tre stegene må utføres før et lønns- og personalsystem kan gjøre kall mot Nav sitt inntektsmelding-API for sykepenger. Steg 1 må gjøres én gang per lønns- og personalsystem, steg 2 må gjøres én gang per nye sluttbruker, mens steg 3 må gjøres hver gang lønns- og personalsystemet skal kalle inntektsmelding-APIet.
 
