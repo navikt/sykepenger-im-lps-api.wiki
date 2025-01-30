@@ -51,7 +51,7 @@ Eksempel-request fra da Nav registrerte sin test-LPS, Tigersys:
 
 
 
-2. Opprett systembrukerforespørsel på vegne av sluttbrukeren
+### 2. Opprett systembrukerforespørsel på vegne av sluttbrukeren
 Dette gjøres én gang per nye sluttbruker (kunde) i lønns- og personalsystemet, og er derfor mest hensiktsmessig å gjøre i programvarekoden til lønns- og personalsystemet.
 
 For å få lov til å opprette en systembrukerforespørsel på vegne av sluttbrukeren må man autentisere seg med et Maskinporten-token for scopet altinn:authentication/systemuser.request.write . For å få tilgang til dette scopet for sin LPS-leverandørorganisasjon må man ta kontakt med Altinn/Digdir (f.eks. via servicedesk@altinn.no).
@@ -83,7 +83,7 @@ Eksempel-request for registrering av en ny sluttbruker i Nav sin test-LPS, Tiger
 
 
 
-3. Autentiser med systembrukeren til sluttbrukeren
+### 3. Autentiser med systembrukeren til sluttbrukeren
 Dette gjøres hver gang man vil gjøre kall til Nav sitt inntektsmelding-API (hvis man allerede har et gyldig systembrukertoken for sluttbrukeren man handler på vegne av, kan man bruke det helt til det utløper).
 
 For å hente et Maskinporten-token for systembrukeren, må man legge til en ekstra systembruker-claim når man henter tokenet med Maskinporten-klienten. Les mer om Maskinporten-token for systembruker i Digdir sin dokumentasjon her: https://docs.digdir.no/docs/Maskinporten/maskinporten_func_systembruker .  For å kunne kalle inntektsmelding-APIet for sykepenger må man hente ut token for scopet nav:helse/im.read . 
