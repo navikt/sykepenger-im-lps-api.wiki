@@ -1,4 +1,4 @@
-Dette er en forenklet utgave av guiden https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-systemproviders/ på Altinn docs som beskriver hvordan sluttbrukersystemer (f.eks. lønns- og personalsystemer) kan 
+Dette er en forenklet utgave av [guiden på Altinn docs](https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-systemproviders/) som beskriver hvordan sluttbrukersystemer (f.eks. lønns- og personalsystemer) kan 
 Registrere systemet sitt i Altinn.
 Opprette systembrukerforespørsel på vegne av sluttbrukeren.
 Autentisere seg som systembrukeren til sluttbrukeren.
