@@ -8,11 +8,11 @@ Alle disse tre stegene må utføres før et lønns- og personalsystem kan gjøre
 ### 1. Registrer systemet i Altinn
 Dette gjøres én gang per nye lønns- og personalsystem, og er derfor enklest å gjøre fra Postman, CURL eller liknende.
 
-For å få lov til å registrere et system i Altinn må man autentisere seg med et Maskinporten-token for scopet altinn:authentication/systemregister.write . For å få tilgang til dette scopet for sin LPS-leverandørorganisasjon må man ta kontakt med Altinn/Digdir (f.eks. via servicedesk@altinn.no).
+For å få lov til å registrere et system i Altinn må man autentisere seg med et Maskinporten-token for scopet `altinn:authentication/systemregister.write`. For å få tilgang til dette scopet for sin LPS-leverandørorganisasjon må man ta kontakt med Altinn/Digdir (f.eks. via servicedesk@altinn.no).
 
-For å hente et Maskinporten-token for systemregister.write-scopet trenger man først en Maskinporten-klient. I testmiljøet kan dette opprettes gjennom å logge inn på https://onboarding.test.maskinporten.no/ og opprette en klient med de scopene man trenger.
+For å hente et Maskinporten-token for `altinn:authentication/systemregister.write`-scopet trenger man først en Maskinporten-klient. I testmiljøet kan dette opprettes gjennom å logge inn på https://onboarding.test.maskinporten.no/ og opprette en klient med de scopene man trenger.
 
-Etter at man har hentet Maskinporten-token med Maskinporten-klienten, kan man veksle dette inn til et Altinn-token med GET til https://platform.tt02.altinn.no/authentication/api/v1/exchange/maskinporten . Etter litt utprøving virker det som dette ikke er nødvendig, men muligens best practise.
+Etter at man har hentet Maskinporten-token med Maskinporten-klienten, anbefaler vi å veksle dette inn til et Altinn-token med GET til `https://platform.tt02.altinn.no/authentication/api/v1/exchange/maskinporten`. Vår erfaring er at denne vekslingen er nødvendig for å utføre deler av operasjonen beskrevet i denne guiden, mens andre deler klarer seg med Maskinporten-tokenet.
 
 Selve registreringen av systemet gjøres med en POST til https://platform.tt02.altinn.no/authentication/api/v1/systemregister/vendor/ hvor man bruker Altinn- eller Maskinporten-tokenet for å autentisere seg. Se API-dokumentasjon her: https://docs.altinn.studio/nb/api/authentication/spec/#/SystemRegister/post_systemregister_vendor.
 
