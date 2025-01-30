@@ -5,7 +5,7 @@ Dette er en spisset utgave av [guiden på Altinn docs](https://docs.altinn.studi
 
 Alle disse tre stegene må utføres før et lønns- og personalsystem kan gjøre kall mot Nav sitt inntektsmelding-API for sykepenger. Steg 1 må gjøres én gang per lønns- og personalsystem, steg 2 må gjøres én gang per nye sluttbruker, mens steg 3 må gjøres hver gang lønns- og personalsystemet skal kalle inntektsmelding-APIet.
 
-1. Registrer systemet i Altinn
+### 1. Registrer systemet i Altinn
 Dette gjøres én gang per nye lønns- og personalsystem, og er derfor enklest å gjøre fra Postman, CURL eller liknende.
 
 For å få lov til å registrere et system i Altinn må man autentisere seg med et Maskinporten-token for scopet altinn:authentication/systemregister.write . For å få tilgang til dette scopet for sin LPS-leverandørorganisasjon må man ta kontakt med Altinn/Digdir (f.eks. via servicedesk@altinn.no).
