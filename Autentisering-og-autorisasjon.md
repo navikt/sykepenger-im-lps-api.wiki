@@ -14,9 +14,9 @@ For å hente et Maskinporten-token for `altinn:authentication/systemregister.wri
 
 Etter at man har hentet Maskinporten-token med Maskinporten-klienten, anbefaler vi å veksle dette inn til et Altinn-token med GET til `https://platform.tt02.altinn.no/authentication/api/v1/exchange/maskinporten`. Vår erfaring er at denne vekslingen er nødvendig for å utføre deler av operasjonen beskrevet i denne guiden, mens andre deler klarer seg med Maskinporten-tokenet.
 
-Selve registreringen av systemet gjøres med en POST til https://platform.tt02.altinn.no/authentication/api/v1/systemregister/vendor/ hvor man bruker Altinn- eller Maskinporten-tokenet for å autentisere seg. Se API-dokumentasjon her: https://docs.altinn.studio/nb/api/authentication/spec/#/SystemRegister/post_systemregister_vendor.
+Selve registreringen av systemet gjøres med en POST til `https://platform.tt02.altinn.no/authentication/api/v1/systemregister/vendor/` hvor man bruker Altinn-tokenet for å autentisere seg. Se API-dokumentasjonen til Altinn [her](https://docs.altinn.studio/nb/api/authentication/spec/#/SystemRegister/post_systemregister_vendor).
 
-I POST-requesten spesifiserer man hvilke rettigheter systemet trenger for å fungere. For Nav sitt inntektsmelding-API for sykepenger så spesifiserer man lesetilgang til ressursen nav_sykepenger_inntektsmelding-nedlasting .
+I POST-requesten spesifiserer man hvilke rettigheter systemet trenger for å fungere. For Nav sitt inntektsmelding-API for sykepenger så spesifiserer man lesetilgang til ressursen `nav_sykepenger_inntektsmelding-nedlasting`.
 
 Eksempel-request fra da Nav registrerte sin test-LPS, Tigersys:
 {
