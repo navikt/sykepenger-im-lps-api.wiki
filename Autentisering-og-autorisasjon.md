@@ -12,13 +12,14 @@ For å få lov til å registrere et system i Altinn må man autentisere seg med 
 
 For å hente et Maskinporten-token for `altinn:authentication/systemregister.write`-scopet trenger man først en Maskinporten-klient. I testmiljøet kan dette opprettes gjennom å logge inn på https://onboarding.test.maskinporten.no/ og opprette en klient med de scopene man trenger.
 
-Etter at man har hentet Maskinporten-token med Maskinporten-klienten, anbefaler vi å veksle dette inn til et Altinn-token med GET til `https://platform.tt02.altinn.no/authentication/api/v1/exchange/maskinporten`. Vår erfaring er at denne vekslingen er nødvendig for å utføre deler av operasjonen beskrevet i denne guiden, mens andre deler klarer seg med Maskinporten-tokenet.
+Etter at man har hentet Maskinporten-token med Maskinporten-klienten, anbefaler vi å veksle dette inn til et Altinn-token med GET til `https://platform.tt02.altinn.no/authentication/api/v1/exchange/maskinporten`. Vår erfaring er at denne vekslingen er nødvendig for å utføre deler av operasjonene beskrevet i denne guiden, mens andre deler klarer seg med Maskinporten-tokenet.
 
 Selve registreringen av systemet gjøres med en POST til `https://platform.tt02.altinn.no/authentication/api/v1/systemregister/vendor/` hvor man bruker Altinn-tokenet for å autentisere seg. Se API-dokumentasjonen til Altinn [her](https://docs.altinn.studio/nb/api/authentication/spec/#/SystemRegister/post_systemregister_vendor).
 
 I POST-requesten spesifiserer man hvilke rettigheter systemet trenger for å fungere. For Nav sitt inntektsmelding-API for sykepenger så spesifiserer man lesetilgang til ressursen `nav_sykepenger_inntektsmelding-nedlasting`.
 
 Eksempel-request fra da Nav registrerte sin test-LPS, Tigersys:
+```
 {
   "id": "315339138_tigersys",
   "vendor": {
@@ -48,7 +49,7 @@ Eksempel-request fra da Nav registrerte sin test-LPS, Tigersys:
   "allowedRedirectUrls": [ "https://hag-lps-api-client.ekstern.dev.nav.no/velkommen" ],
   "clientId": [ "???" ]
 }
-
+```
 
 
 ### 2. Opprett systembrukerforespørsel på vegne av sluttbrukeren
