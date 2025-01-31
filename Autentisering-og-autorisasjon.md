@@ -1,4 +1,4 @@
-Dette er en spisset utgave av [guiden på Altinn docs](https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-systemproviders/) som beskriver hvordan sluttbrukersystemer (f.eks. lønns- og personalsystemer) kan 
+Dette er en tilpasset utgave av [guiden på Altinn docs](https://docs.altinn.studio/nb/authentication/guides/systemauthentication-for-systemproviders/) som beskriver hvordan sluttbrukersystemer (f.eks. lønns- og personalsystemer) kan 
 1. Registrere systemet sitt i Altinn.
 2. Opprette systembrukerforespørsel på vegne av sluttbrukeren.
 3. Autentisere seg som systembrukeren til sluttbrukeren.
@@ -55,9 +55,9 @@ Eksempel-request fra da Nav registrerte sin test-LPS, Tigersys:
 ### 2. Opprett systembrukerforespørsel på vegne av sluttbrukeren
 Dette gjøres én gang per nye sluttbruker (kunde) i lønns- og personalsystemet, og er derfor mest hensiktsmessig å gjøre i programvarekoden til lønns- og personalsystemet.
 
-For å få lov til å opprette en systembrukerforespørsel på vegne av sluttbrukeren må man autentisere seg med et Maskinporten-token for scopet altinn:authentication/systemuser.request.write . For å få tilgang til dette scopet for sin LPS-leverandørorganisasjon må man ta kontakt med Altinn/Digdir (f.eks. via servicedesk@altinn.no).
+For å få lov til å opprette en systembrukerforespørsel på vegne av sluttbrukeren må man autentisere seg med et Maskinporten-token for scopet `altinn:authentication/systemuser.request.write`. For å få tilgang til dette scopet for sin LPS-leverandørorganisasjon må man ta kontakt med Altinn/Digdir (f.eks. via servicedesk@altinn.no).
 
-Systembrukerforespørselen opprettes med en POST til https://platform.tt02.altinn.no/authentication/api/v1/systemuser/request/vendor/ .
+Systembrukerforespørselen opprettes med en POST til `https://platform.tt02.altinn.no/authentication/api/v1/systemuser/request/vendor/`.
 Autentisering foregår likt som i punkt 1. Registrer systemet i Altinn, men denne gangen med altinn:authentication/systemuser.request.write-scopet. Se API-dokumentasjonen her: https://docs.altinn.studio/nb/api/authentication/spec/#/RequestSystemUser/post_systemuser_request_vendor.
 
 I requesten setter man en redirect-url som sluttbrukeren blir sendt tilbake til etter at han har godkjent forespørselen om systemtilgang i Altinn. I responsen får man en bekreftelses-url som man kan sende sluttbrukeren videre til. Sluttbruker vil da måtte logge seg på i Altinn og bekrefte at lønns- og personalsystemet får systemtilgang.
