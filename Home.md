@@ -2,7 +2,7 @@
 
 Her finner du informasjon om Nav sitt API for Inntektsmelding - Sykepenger og teknisk informasjon om hvordan Lønns- og Personalsystemer (**LPS**), også kalt SluttbrukerSystem (**SBS**) kan koble seg til dette APIet. 
 
-## Kort om tjenesten
+# Kort om tjenesten
 
 Etter endt arbeidsgiverperiode (**AGP**), sender den sykmeldte søknad om sykepenger til Nav. 
 Nav oppretter så en **Forespørsel** om **Inntektsmelding** som sendes til den sykmeldtes arbeidsgiver. 
