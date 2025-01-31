@@ -1,1 +1,22 @@
-Her kommer noe info
+# Kom i gang
+
+Her finner du informasjon om Nav sitt API for Inntektsmelding - Sykepenger og teknisk informasjon om hvordan Lønns- og Personalsystemer (**LPS**), også kalt SluttbrukerSystem (**SBS**) kan koble seg til dette APIet. 
+
+## Kort om tjenesten
+
+Etter endt arbeidsgiverperiode (**AGP**), sender den sykmeldte søknad om sykepenger til Nav. 
+Nav oppretter så en **Forespørsel** om **Inntektsmelding** som sendes til den sykmeldtes arbeidsgiver. 
+
+Arbeidsgiver besvarer forespørselen ved å sende inn en Inntektsmelding til Nav. Typisk inneholder denne opplysninger fra Arbeidsgiver om Arbeidsgiverperiode, Inntekt og evt. Refusjon.
+
+Dette APIet gir LPS mulighet til å hente forespørsler og innsendte inntektsmeldinger på vegne av sine kunder (Arbeidsgivere).
+Arbeidsgiveren må gi LPS samtykke til å opprette en **Systembruker** 
+
+
+
+For mer utfyllende informasjon om sykepenger og inntektsmelding, se [https://www.nav.no/arbeidsgiver/sykepenger](https://www.nav.no/arbeidsgiver/sykepenger) og [https://www.nav.no/arbeidsgiver/inntektsmelding](https://www.nav.no/arbeidsgiver/inntektsmelding)
+
+
+
+
+
