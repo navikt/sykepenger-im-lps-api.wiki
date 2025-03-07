@@ -6,17 +6,17 @@ Vi anbefaler å bruke dialogport-IDen i Altinn-eventet til å hente hele dialoge
 En dialogrespons kan se slik ut:
 ```
 {
-  "id": "01954204-a578-746c-b842-253ae7ee0432",
-  "revision": "1ad9c781-b635-4374-a20d-ea3b8045dffd",
+  "id": "01957150-9bbe-71b3-a61a-c7d05a778652",
+  "revision": "078c5af9-d128-4900-848d-d49d886e0081",
   "org": "nav",
   "serviceResource": "urn:altinn:resource:nav_sykepenger_inntektsmelding-nedlasting",
   "serviceResourceType": "genericaccessresource",
   "party": "urn:altinn:organization:identifier-no:315587336",
   "externalReference": "01951d86-5b14-7f87-b133-2000fbcc4b8e",
-  "createdAt": "2025-02-26T11:29:15.6400590Z",
-  "updatedAt": "2025-02-26T11:29:35.0529350Z",
+  "createdAt": "2025-03-07T15:54:23.0387280Z",
+  "updatedAt": "2025-03-07T15:54:36.8319110Z",
   "status": "InProgress",
-  "systemLabel": "Archive",
+  "systemLabel": "Default",
   "content": {
     "title": {
       "value": [
@@ -37,11 +37,11 @@ En dialogrespons kan se slik ut:
       "mediaType": "text/plain"
     }
   },
-  "dialogToken": "**********",
+  "dialogToken": "***********",
   "transmissions": [
     {
-      "id": "01954204-a577-74f9-990a-5ee628926854",
-      "createdAt": "2025-02-26T11:29:15.6400590Z",
+      "id": "01957150-9bbd-75d4-a70f-c31a4e777cc0",
+      "createdAt": "2025-03-07T15:54:23.0387280Z",
       "isAuthorized": true,
       "type": "Information",
       "sender": {
@@ -69,7 +69,7 @@ En dialogrespons kan se slik ut:
       },
       "attachments": [
         {
-          "id": "01954204-a578-746c-b86f-3d86f995a318",
+          "id": "01957150-9bbe-71b3-a65e-7944bc66d66d",
           "displayName": [
             {
               "value": "Sykmelding AKROBATISK PUS 03.09.2024 - 26.09.2024.html",
@@ -85,7 +85,7 @@ En dialogrespons kan se slik ut:
           ]
         },
         {
-          "id": "01954204-a578-746c-b886-eee44f7b2f2e",
+          "id": "01957150-9bbe-71b3-a67c-0ea4b35290b0",
           "displayName": [
             {
               "value": "Sykmelding AKROBATISK PUS 03.09.2024 - 26.09.2024.json",
@@ -103,8 +103,8 @@ En dialogrespons kan se slik ut:
       ]
     },
     {
-      "id": "01954204-d1c6-70fd-aee2-546a5b93007c",
-      "createdAt": "2025-02-26T11:29:27.0849130Z",
+      "id": "01957150-b959-7657-a7ea-deddae81ab63",
+      "createdAt": "2025-03-07T15:54:30.7654150Z",
       "isAuthorized": true,
       "type": "Request",
       "sender": {
@@ -132,39 +132,8 @@ En dialogrespons kan se slik ut:
       }
     },
     {
-      "id": "01954204-e0dd-7573-946c-4c7a4744599b",
-      "createdAt": "2025-02-26T11:29:30.8471750Z",
-      "isAuthorized": true,
-      "extendedType": "MANGLER_ENDRINGAARSAK_INNTEKT",
-      "relatedTransmissionId": "01954204-d1c6-70fd-aee2-546a5b93007c",
-      "type": "Rejection",
-      "sender": {
-        "actorType": "ServiceOwner"
-      },
-      "content": {
-        "title": {
-          "value": [
-            {
-              "value": "Inntektsmelding ikke godkjent",
-              "languageCode": "nb"
-            }
-          ],
-          "mediaType": "text/plain"
-        },
-        "summary": {
-          "value": [
-            {
-              "value": "Vennligst send inn inntektsmelding for AKROBATISK PUS for perioden 03.09.2024 - 26.09.2024 på nytt.",
-              "languageCode": "nb"
-            }
-          ],
-          "mediaType": "text/plain"
-        }
-      }
-    },
-    {
-      "id": "01954204-f14a-7062-9424-24a9421b6cbd",
-      "createdAt": "2025-02-26T11:29:35.0529350Z",
+      "id": "01957150-d19d-74d4-8e05-15e0837f044b",
+      "createdAt": "2025-03-07T15:54:36.8319110Z",
       "isAuthorized": true,
       "type": "Acceptance",
       "sender": {
@@ -194,7 +163,7 @@ En dialogrespons kan se slik ut:
   ],
   "guiActions": [
     {
-      "id": "01954204-d22d-73ce-8373-268f59d42971",
+      "id": "01957150-b9ed-75af-81c9-9ca5bcb1c0a3",
       "action": "read",
       "url": "https://arbeidsgiver.intern.dev.nav.no/im-dialog/8e1ac9cc-34d4-4342-b865-3fb5fe9b154c",
       "isAuthorized": true,
@@ -209,21 +178,26 @@ En dialogrespons kan se slik ut:
       ]
     }
   ],
+  "apiActions": [
+    {
+      "id": "01957150-b9ed-75af-81c5-a1ba9a2c75e7",
+      "action": "write",
+      "isAuthorized": true,
+      "endpoints": [
+        {
+          "id": "01957150-b9ed-75af-81c8-29ee50a8f6fc",
+          "url": "https://sykepenger-im-lps-api.ekstern.dev.nav.no/v1/inntektsmelding",
+          "httpMethod": "POST",
+          "documentationUrl": "https://sykepenger-im-lps-api.ekstern.dev.nav.no/swagger",
+          "deprecated": false
+        }
+      ]
+    }
+  ],
   "seenSinceLastUpdate": [
     {
-      "id": "01954205-b50d-7743-8c52-6d56756d24ac",
-      "seenAt": "2025-02-26T11:30:25.1656660Z",
-      "seenBy": {
-        "actorType": "PartyRepresentative",
-        "actorName": "DAGBOT ØDE",
-        "actorId": "urn:altinn:person:identifier-ephemeral:bf16ee388a"
-      },
-      "isViaServiceOwner": false,
-      "isCurrentEndUser": false
-    },
-    {
-      "id": "0195711a-8707-72be-a282-62b00a3b2aaa",
-      "seenAt": "2025-03-07T14:55:18.7912850Z",
+      "id": "01957151-696d-7574-945a-fede299d83c5",
+      "seenAt": "2025-03-07T15:55:15.6934490Z",
       "seenBy": {
         "actorType": "PartyRepresentative",
         "actorName": "System User",
