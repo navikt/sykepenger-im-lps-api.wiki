@@ -1,0 +1,2 @@
+### Dialogporten
+Altinn-eventer som har sitt opphav fra dialoger i [Dialogporten](https://docs.altinn.studio/dialogporten/) vil inneholde dialog-IDen under feltet `resourceinstance`. Vi anbefaler å bruke dialogport-IDen til å hente hele dialogen fra `https://platform.tt02.altinn.no/dialogporten/api/v1/enduser/dialogs/{{dialogId}}`, hvor man autentiserer seg med et systembruker med scopet `digdir:dialogporten`.
