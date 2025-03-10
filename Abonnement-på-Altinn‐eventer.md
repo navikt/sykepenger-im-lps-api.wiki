@@ -1,6 +1,4 @@
-Etter å ha opprettet en systembruker for en ny kunde, anbefaler vi å sette opp et abonnement på Altinn-eventer for den nye kunden. Dette er for å kunne motta hendelser fra Nav maskinelt når det f.eks. har kommet inn en sykmelding eller Nav har behov for inntektsmelding. 
-
-Da vil Nav poste dialoger og oppdateringer på dialoger til Dialogporten som vil generere Altinn-eventer som et lønns- og personalsystem kan konsumere.
+Straks man har opprettet en systembruker for en ny kunde, anbefaler vi å sette opp et abonnement på Altinn-eventer for den nye kunden. Etter hvert som en sykepengesak skrider frem, vil Nav poste dialoger til arbeidsgiver gjennom Dialogporten. Nye dialoger og endringer på eksisterende dialoger vil generere Altinn-eventer som et lønns- og personalsystem vil bli varslet om dersom man har satt opp et abonnement.
 
 For å sette opp et abonnement på eventer i Altinn må man autentisere seg med et systembruker-token for scopet `altinn:events.subscribe` og gjøre en POST til `https://platform.tt02.altinn.no/events/api/v1/subscriptions`. 
 
