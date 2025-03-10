@@ -1,4 +1,4 @@
-Altinn-eventer som har sitt opphav fra dialoger i [Dialogporten](https://docs.altinn.studio/dialogporten/) vil inneholde dialog-IDen under feltet `resourceinstance`. 
+Altinn-eventer som har sitt opphav fra dialoger i [Dialogporten](https://docs.altinn.studio/dialogporten/) vil inneholde dialog-IDen under feltet `resourceinstance`. Se [Abonnement på Altinn-eventer](https://github.com/navikt/sykepenger-im-lps-api/wiki/Abonnement-p%C3%A5-Altinn%E2%80%90eventer) for hvordan man kan sette opp abonnement på Altinn-eventer.
 
 Vi anbefaler å bruke dialogport-IDen i Altinn-eventet til å hente hele dialogen fra `https://platform.tt02.altinn.no/dialogporten/api/v1/enduser/dialogs/{{dialogId}}`, hvor man autentiserer seg med et systembruker-token med scopet `digdir:dialogporten`.
 
