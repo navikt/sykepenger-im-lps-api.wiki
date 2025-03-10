@@ -12,11 +12,8 @@ For å få lov til å registrere et system i Altinn må man autentisere seg med 
 
 For å hente et Maskinporten-token for `altinn:authentication/systemregister.write`-scopet trenger man først en Maskinporten-klient. I testmiljøet kan dette opprettes gjennom å logge inn på https://onboarding.test.maskinporten.no/ og opprette en klient med de scopene man trenger.
 
-```
-For å gjøre livet enklere anbefaler vi å legge til alle de scopene man vil trenge når man først oppretter en Maskinporten-klient:
-`altinn:authentication/systemregister.write`, `altinn:authentication/systemuser.request.write`,
-`altinn:authentication/systemuser.request.read`, `nav:helse/im.read`, `altinn:events.subscribe` og `digdir:dialogporten`.
-```
+> [!TIP]
+> For å gjøre livet enklere anbefaler vi å legge til alle de scopene man vil trenge når man først oppretter en Maskinporten-klient: `altinn:authentication/systemregister.write`, `altinn:authentication/systemuser.request.write`, `altinn:authentication/systemuser.request.read`, `nav:helse/im.read`, `altinn:events.subscribe` og `digdir:dialogporten`.
 
 Etter at man har hentet Maskinporten-token med Maskinporten-klienten, anbefaler vi å veksle dette inn til et Altinn-token med GET til `https://platform.tt02.altinn.no/authentication/api/v1/exchange/maskinporten`. Vår erfaring er at denne vekslingen er nødvendig for å utføre deler av operasjonene beskrevet i denne guiden, mens andre deler klarer seg med Maskinporten-tokenet.
 
@@ -68,7 +65,8 @@ Autentisering foregår likt som for [1. Registrer systemet i Altinn](https://git
 
 I requesten setter man en redirect-url som sluttbrukeren blir sendt tilbake til etter at han har godkjent forespørselen om systemtilgang i Altinn. I responsen får man en bekreftelses-url som man kan sende sluttbrukeren videre til. Sluttbruker vil da måtte logge seg på i Altinn og bekrefte at lønns- og personalsystemet får systemtilgang.
 
-_NB: Bekreftelses-urlen kommer kun første gang man oppretter systembrukerforespørselen (dersom man gjør samme kall en gang til vil den ikke være en del av responsen). For å hente bekreftelses-urlen på nytt kan man gjøre en GET til `https://platform.tt02.altinn.no/authentication/api/v1/systemuser/request/vendor/{requestId}`, som krever et Altinn-token med scopet `altinn:authentication/systemuser.request.read`._ 
+> [!TIP]
+> Bekreftelses-urlen kommer kun første gang man oppretter systembrukerforespørselen (dersom man gjør samme kall en gang til vil den ikke være en del av responsen). For å hente bekreftelses-urlen på nytt kan man gjøre en GET til `https://platform.tt02.altinn.no/authentication/api/v1/systemuser/request/vendor/{requestId}`, som krever et Altinn-token med scopet `altinn:authentication/systemuser.request.read`._ 
 
 Eksempel-request for registrering av en ny sluttbruker i Nav sin test-LPS, Tigersys:
 ```
