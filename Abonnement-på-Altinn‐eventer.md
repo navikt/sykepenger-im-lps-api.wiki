@@ -1,4 +1,3 @@
-### Altinn-eventer
 Etter å ha opprettet en systembruker for en ny kunde, anbefaler vi å sette opp et abonnement på Altinn-eventer for den nye kunden. Dette er for å kunne motta hendelser fra Nav maskinelt når det f.eks. har kommet inn en sykmelding eller Nav har behov for inntektsmelding. 
 
 Da vil Nav poste dialoger og oppdateringer på dialoger til Dialogporten som vil generere Altinn-eventer som et lønns- og personalsystem kan konsumere.
