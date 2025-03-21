@@ -38,3 +38,7 @@ For å få tilgang til å bruke API for inntektsmeldingen, må systemet ta i bru
 Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lps-api/wiki/2.-Autentisering-og-autorisasjon)
 
 # Informasjonselementene i inntektsmeldingen
+
+::: tip TIPS
+_Beskrivelse av elementene_
+:::
