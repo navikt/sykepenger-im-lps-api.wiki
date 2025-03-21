@@ -20,6 +20,14 @@ Arbeidsgiveren må gi LPS samtykke til å opprette en **Systembruker**
 For mer utfyllende informasjon om sykepenger og inntektsmelding, se [https://www.nav.no/arbeidsgiver/sykepenger](https://www.nav.no/arbeidsgiver/sykepenger) og [https://www.nav.no/arbeidsgiver/inntektsmelding](https://www.nav.no/arbeidsgiver/inntektsmelding)
 
 
+# Arbeidsforhold
+
+Alle arbeidsforhold det skal sendes inntektsmelding for, må være rapportert i a-ordningen.
+
+Inntektsmeldingen sendes med org.nr for underenhet som avsender.
+Som hovedregel skal arbeidsgiver sende én inntektsmelding for underenheten. Er det flere arbeidsforhold i samme underenhet skal inntekter og gradering av fravær slås sammen og leveres i samme melding.
+
+
 
 
 
