@@ -51,5 +51,5 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 | Feltnavn      |      Datatype       | Påkrevd |Liste| Beskrivelse|
 | :-------------| :----------- | :--- |:------------|:------|
 | agp | object  | false |false|Arbeidsgiverperioden|
-| perioder | array  | betinget |true|Arbeidsgiverperioden|
+| perioder | array  | betinget |true||
 
