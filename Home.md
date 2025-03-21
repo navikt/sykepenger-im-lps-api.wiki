@@ -41,14 +41,15 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 
 ## Referanser
 
-| Feltnavn      |      Datatype       | Påkrevd | Beskrivelse|
-| :-------------| :----------- | :--- |:------------|
-| navReferanseId | string/uuid | true |Nav referanseID|
+| Feltnavn      |      Datatype       | Påkrevd |Liste| Beskrivelse|
+| :-------------| :----------- | :--- |:------------|:------|
+| navReferanseId | string/uuid | true |false|Nav referanseID|
 
 
-## agp - Sykdom i arbeidsgiverperioden
+## Arbeidsgiverperioden
 
-| Feltnavn      |      Datatype       | Påkrevd | Beskrivelse|
-| :-------------| :----------- | :--- |:------------|
-| agp |  | betinget |Arbeidsgiverperiode|
+| Feltnavn      |      Datatype       | Påkrevd |Liste| Beskrivelse|
+| :-------------| :----------- | :--- |:------------|:------|
+| agp | object  | false |false|Arbeidsgiverperioden|
+| perioder | array  | betinget |true|Arbeidsgiverperioden|
 
