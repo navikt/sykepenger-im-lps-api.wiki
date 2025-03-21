@@ -34,5 +34,5 @@ Hvis arbeidsgiver ønsker å sende inn en melding for å endre tidligere innsend
 
 # Tilganger
 
-For å få tilgang til å bruke API for inntektsmeldingen, må  [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lps-api/wiki/2.-Autentisering-og-autorisasjon)
+For å få tilgang til å bruke API for inntektsmeldingen, må systemet ta i bruk konseptet systembruker. Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lps-api/wiki/2.-Autentisering-og-autorisasjon)
 
