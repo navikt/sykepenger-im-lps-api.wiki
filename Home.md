@@ -34,5 +34,5 @@ Hvis arbeidsgiver ønsker å sende inn en melding for å endre tidligere innsend
 
 # Tilganger
 
-Se [bla](https://github.com/navikt/sykepenger-im-lps-api/wiki/2.-Autentisering-og-autorisasjon)
+Se [[2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lps-api/wiki/2.-Autentisering-og-autorisasjon)
 
