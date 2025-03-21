@@ -41,9 +41,9 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 
 ## Referanser
 
-| Feltnavn      |      Datatype       | Påkrevd |Liste| Beskrivelse|
-| :-------------| :----------- | :--- |:------------|:------|
-| navReferanseId | string/uuid | true |false|Nav referanseID|
+| Feltnavn      | Beskrivelse|
+| :-------------| :----------- |
+| navReferanseId|Nav referanseID|
 
 
 ## Arbeidsgiverperioden - agp
