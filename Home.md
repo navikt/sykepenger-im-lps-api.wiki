@@ -46,10 +46,15 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 | navReferanseId | string/uuid | true |false|Nav referanseID|
 
 
-## Arbeidsgiverperioden
+## Arbeidsgiverperioden - agp
 
-| Feltnavn      |      Datatype       | Påkrevd |Liste| Beskrivelse|
-| :-------------| :----------- | :--- |:------------|:------|
-| agp | object  | false |false|Arbeidsgiverperioden|
-| perioder | array  | betinget |true||
+| Feltnavn      | Beskrivelse|
+| :-------------| :----------- |
+| agp |Arbeidsgiverperioden|
+| perioder |liste av perioder i agp|
+|egenmeldinger|egenmeldingsdager|
+|redusertLoennIAgp|Redusert eller ikke utbetalt lønn i arbeidsgiverperioden|
+|beloep|Beløp utbetalt i arbeidsgiverperioden|
+|begrunnelse|Begrunnelse for redusert eller ikke utbetalt lønni arbeidsgiverperioden|
+
 
