@@ -4,6 +4,8 @@ Her finner du informasjon om Nav sitt API for Inntektsmelding - Sykepenger og te
 
 # Kort om tjenesten
 
+Arbeidsgiver skal sende inn inntektsmelding for arbeidstakere som søker om ytelsen sykepenger. 
+
 Etter endt arbeidsgiverperiode (**AGP**), sender den sykmeldte søknad om sykepenger til Nav. 
 Nav oppretter så en **Forespørsel** om **Inntektsmelding** som sendes til den sykmeldtes arbeidsgiver. 
 
@@ -16,6 +18,7 @@ Arbeidsgiveren må gi LPS samtykke til å opprette en **Systembruker**
 
 
 For mer utfyllende informasjon om sykepenger og inntektsmelding, se [https://www.nav.no/arbeidsgiver/sykepenger](https://www.nav.no/arbeidsgiver/sykepenger) og [https://www.nav.no/arbeidsgiver/inntektsmelding](https://www.nav.no/arbeidsgiver/inntektsmelding)
+
 
 
 
