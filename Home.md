@@ -32,5 +32,7 @@ Som hovedregel skal arbeidsgiver sende én inntektsmelding for underenheten. Er 
 Hvis arbeidsgiver ønsker å sende inn en melding for å endre tidligere innsendte opplysninger eller gi flere opplysninger enn i tidligere inntektsmelding, så skal det sendes inn en korrigert inntektsmelding. Meldingen skal være komplett og inneholde både opplysningene som er og ikke er endret.
 
 
+# Tilganger
+
 
 
