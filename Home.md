@@ -46,7 +46,7 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 | navReferanseId | string/uuid | true |Nav referanseID|
 
 
-## agp - Sykdom i arbeidsgiveråerioden
+## agp - Sykdom i arbeidsgiverperioden
 
 | Feltnavn      |      Datatype       | Påkrevd | Beskrivelse|
 | :-------------| :----------- | :--- |:------------|
