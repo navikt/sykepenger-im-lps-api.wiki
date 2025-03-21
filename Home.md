@@ -57,6 +57,8 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 |beloep|Beløp utbetalt i arbeidsgiverperioden|
 |begrunnelse|Begrunnelse for redusert eller ikke utbetalt lønni arbeidsgiverperioden|
 
+### Begrunnelser for redusert eller ikke utbetalt lønn i arbeidsgiverperioden
+
 | Begrunnelser  | Beskrivelse|
 | :-------------| :----------- |
 | ArbeidOpphoert||
