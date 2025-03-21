@@ -40,5 +40,5 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 # Informasjonselementene i inntektsmeldingen
 
 ::: tip TIPS
-_Beskrivelse av elementene_
+_Beskrivelse_
 :::
