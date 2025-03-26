@@ -93,3 +93,15 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 | StreikEllerLockout|Beløpet er redusert eller ikke utbetalt som følge av streik eller lockout|
 | TidligereVirksomhet|Beløpet er redusert eller ikke utbetalt fordi arbeidsgiverperioden helt eller delvis ble gjennomført hos tidligere arbeidsgiver|
 
+## Beregnet inntekt
+| Feltnavn      | Beskrivelse|
+| :-------------| :----------- |
+|inntekt|Oppgi inntekt i samsvar med folketrygdloven § 8-28. Beløpet skal angis som et månedsbeløp|
+|beloep||
+|endringAarsak|Liste over endringsårsaker|
+|endringsAarsaker|Dersom inntekten ikke skal beregnes etter [hovedregelen|https://www.nav.no/arbeidsgiver/inntektsmelding#beregningsregler-for-sykepenger] for beregnings av sykepenger, skal årsaken(-e) til dette fylles ut|
+
+### Årsak til at inntekten ikke skal beregnes som 
+
+Månedsinntekten fastsettes som hovedregel på grunnlag av et gjennomsnitt av inntekten som er rapportert til a-ordningen i de tre siste kalendermånedene før sykefraværet startet. Denne perioden omtales som beregningsperioden.
+Dersom den ansatte i løpet av beregningsperioden har hatt varig lønnsendring, endring i arbeidstid, ubetalt permisjon, ferie, sykefravær eller permittering, skal vårt forslag til månedsinntekt justeres.
