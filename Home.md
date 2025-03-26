@@ -103,7 +103,7 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 
 ### Årsak til at inntekten ikke skal beregnes etter hovedregelen i folketrygdloven § 8-28
 
-Månedsinntekten fastsettes som hovedregel på grunnlag av et gjennomsnitt av inntekten som er rapportert til a-ordningen i de tre siste kalendermånedene før sykefraværet startet. Denne perioden omtales som beregningsperioden.
+Månedsinntekten fastsettes som hovedregel på grunnlag av et gjennomsnitt av inntektene som er rapportert til a-ordningen i de tre siste kalendermånedene før sykefraværet startet. Denne perioden omtales som beregningsperioden.
 Dersom den ansatte i løpet av beregningsperioden har hatt varig lønnsendring, endring i arbeidstid, ubetalt permisjon, ferie, sykefravær eller permittering, skal vårt forslag til månedsinntekt justeres.
 
 | Årsaker  | Beskrivelse|
