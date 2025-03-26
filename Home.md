@@ -61,18 +61,17 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 
 | Begrunnelser  | Beskrivelse|
 | :-------------| :----------- |
-| ArbeidOpphoert||
-| BeskjedGittForSent||
-| BetvilerArbeidsufoerhet||
-| FerieEllerAvspasering||
-| FiskerMedHyre||
-| FravaerUtenGyldigGrunn||
-| IkkeFravaer||
-| IkkeFullStillingsandel||
-| IkkeLoenn||
-| LovligFravaer||
-| ManglerOpptjening||
-| Permittering||
-| Saerregler||
-| StreikEllerLockout||
-| TidligereVirksomhet||
+| ArbeidOpphoert|Beløpet er redusert fordi arbeidsforholdet opphørte i arbeidsgiverperioden|
+| BeskjedGittForSent|Beløpet er redusert eller satt til 0,- fordi melding om fraværet kom for sent, eller fordi sykmelding ikke ble sendt i tide|
+| BetvilerArbeidsufoerhet|Arbeidsgiveren bestrider at arbeidstakeren er arbeidsufør|
+| FerieEllerAvspasering|Som følge av lovbestemt ferie eller avspasering har det gått under 16 dager siden arbeidet ble gjenopptatt|
+| FiskerMedHyre|Beløpet er ikke utbetalt ettersom arbeidstakeren er fisker med hyre|
+| FravaerUtenGyldigGrunn|Beløpet er redusert som følge av fravær uten gyldig fraværsgrunn|
+| IkkeFullStillingsandel|Arbeidstakeren har ikke gjenopptatt sin stillingsandel i sin helhet etter forrige sykefravær|
+| IkkeLoenn|Beløp er ikke utbetalt ettersom det ikke foreligger avtale om videre arbeid i arbeidsgiverperioden|
+| LovligFravaer|Beløpet er redusert som følge av lovlig fravær uten rett til lønn|
+| ManglerOpptjening|Beløp er ikke utbetalt fordi kravet om fire ukers opptjeningstid i virksomheten ikke er oppfylt|
+| Permittering|Beløpet er redusert eller ikke utbetalt som følge av permittering|
+| Saerregler|Beløpet er redusert eller ikke utbetalt som følge av særskilte unntaksbestemmelser i regelverket|
+| StreikEllerLockout|Beløpet er redusert eller ikke utbetalt som følge av streik eller lockout|
+| TidligereVirksomhet|Beløpet er redusert eller ikke utbetalt fordi arbeidsgiverperioden helt eller delvis ble gjennomført hos tidligere arbeidsgiver|
