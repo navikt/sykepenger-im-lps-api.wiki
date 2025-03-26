@@ -81,3 +81,4 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 | Saerregler|Beløpet er redusert eller ikke utbetalt som følge av særskilte unntaksbestemmelser i regelverket|
 | StreikEllerLockout|Beløpet er redusert eller ikke utbetalt som følge av streik eller lockout|
 | TidligereVirksomhet|Beløpet er redusert eller ikke utbetalt fordi arbeidsgiverperioden helt eller delvis ble gjennomført hos tidligere arbeidsgiver|
+
