@@ -63,6 +63,17 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 |fom|dato fra og med|
 |tom|dato til og med|
 
+
+## Redusert lønn i arbeidsgiverperioden
+
+| Feltnavn      | Beskrivelse|
+| :-------------| :----------- |
+| redusertLoennIAgp|Redusert lønn i arbeidsgiverperioden|
+|beloep|Det samlede bruttobeløpet arbeidsgiver har utbetalt i arbeidsgiverperioden. Dersom det ikke er utbetalt noe beløp, skal beløpet settes til 0.|
+|begrunnelse|Begrunnelse for redusert eller ikke utbetalt lønn i arbeidsgiverperioden|
+
+
+
 ### Begrunnelser for redusert eller ikke utbetalt lønn i arbeidsgiverperioden
 
 | Begrunnelser  | Beskrivelse|
