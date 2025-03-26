@@ -57,7 +57,7 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 |beloep|Beløp utbetalt i arbeidsgiverperioden|
 |begrunnelse|Begrunnelse for redusert eller ikke utbetalt lønn i arbeidsgiverperioden|
 
-### Egenmeldinger - periodeliste
+### Egenmeldinger
 | Feltnavn      | Beskrivelse|
 | :-------------| :----------- |
 |fom|dato fra og med|
