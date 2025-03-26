@@ -108,4 +108,10 @@ Dersom den ansatte i løpet av beregningsperioden har hatt varig lønnsendring, 
 
 | Årsaker  | Beskrivelse|
 | :-------------| :----------- |
-||||
+|Bonus|Beskrivelse|
+|Feilregistrert|Beskrivelse|
+|Ferie|Beskrivelse|
+|Ferietrekk|Beskrivelse|
+|Nyansatt|Beskrivelse|
+|NyStilling|Beskrivelse|
+
