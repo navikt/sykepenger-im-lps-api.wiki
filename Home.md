@@ -50,7 +50,7 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 
 | Feltnavn      | Beskrivelse|
 | :-------------| :----------- |
-|gap|Arbeidsgiverperioden|
+|agp|Arbeidsgiverperioden|
 | perioder |liste av perioder i agp|
 |egenmeldinger|egenmeldingsdager|
 |redusertLoennIAgp|Redusert eller ikke utbetalt lønn i arbeidsgiverperioden|
