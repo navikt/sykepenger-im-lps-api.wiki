@@ -52,10 +52,11 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 | :-------------| :----------- |
 | agp |Arbeidsgiverperioden|
 | perioder |liste av perioder i agp|
-|egenmeldinger|egenmeldingsdager|
+|egenmeldinger|egenmeldingsdager, periodeliste fom/tom|
 |redusertLoennIAgp|Redusert eller ikke utbetalt lønn i arbeidsgiverperioden|
 |beloep|Beløp utbetalt i arbeidsgiverperioden|
-|begrunnelse|Begrunnelse for redusert eller ikke utbetalt lønni arbeidsgiverperioden|
+|begrunnelse|Begrunnelse for redusert eller ikke utbetalt lønn i arbeidsgiverperioden|
+
 
 ### Begrunnelser for redusert eller ikke utbetalt lønn i arbeidsgiverperioden
 
