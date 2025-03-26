@@ -99,7 +99,7 @@ Se [2. Autentisering og autorisasjon](https://github.com/navikt/sykepenger-im-lp
 |inntekt|Oppgi inntekt i samsvar med folketrygdloven § 8-28. Beløpet skal angis som et månedsbeløp|
 |beloep||
 |endringAarsak|Liste over endringsårsaker|
-|endringsAarsaker|Dersom inntekten ikke skal beregnes etter [hovedregelen](https://www.nav.no/arbeidsgiver/inntektsmelding#beregningsregler-for-sykepenger?target=_blank) for beregning av sykepenger, skal årsaken til dette fylles ut i dette feltet|
+|endringsAarsaker|Dersom inntekten ikke skal beregnes etter [hovedregelen](https://www.nav.no/arbeidsgiver/inntektsmelding#beregningsregler-for-sykepenger){:target="_blank"} for beregning av sykepenger, skal årsaken til dette fylles ut i dette feltet|
 
 ### Årsak til at inntekten ikke skal beregnes som 
 
