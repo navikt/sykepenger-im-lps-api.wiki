@@ -108,10 +108,9 @@ Dersom den ansatte i løpet av beregningsperioden har hatt varig lønnsendring, 
 
 | Årsaker  | Beskrivelse|
 | :-------------| :----------- |
-|Bonus|Beskrivelse|
-|Feilregistrert|Beskrivelse|
-|Ferie|Beskrivelse|
-|Ferietrekk|Beskrivelse|
+|Bonus|Bonusinntektene som er utbetalt i beregningsperioden er et resultat av arbeidstakerens egen arbeidsinnsats, og ville bortfalt ved et sykefravær|
+|Ferie|Den sykmeldte har hatt ferie, som regnes som lovlig fravær, i beregningsperioden.|
+|Ferietrekk|Det er gjort trekk i lønn som følge av ferie i én eller flere av månedene i beregningsperioden|
 |Nyansatt|Beskrivelse|
 |NyStilling|Beskrivelse|
 
