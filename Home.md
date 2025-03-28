@@ -119,3 +119,9 @@ Dersom den ansatte i løpet av beregningsperioden har hatt varig lønnsendring, 
 |Sykefravaer|Arbeidstakeren har hatt lovlig sykefravær i beregningsperioden|
 |Tariffendring|Inntektsendring som følge av tariffendringer. Skal kun oppgis i forbindelse med korrigert inntektsmelding|
 | VarigLoennsendring|Arbeidstakeren har fått varig lønnsendring i løpet av eller etter beregningsperioden, men før tidspunktet for arbeidsuførhet|
+
+## Refusjon
+
+| Feltnavn      | Beskrivelse|
+| :-------------| :----------- |
+|beloepPerMaaned|Dersom arbeidsgiver krever refusjon, skal refusjonsbeløpet oppgis. Beløpet angis som månedsbeløp|
