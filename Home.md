@@ -109,8 +109,13 @@ Dersom den ansatte i løpet av beregningsperioden har hatt varig lønnsendring, 
 | Årsaker  | Beskrivelse|
 | :-------------| :----------- |
 |Bonus|Bonusinntektene som er utbetalt i beregningsperioden er et resultat av arbeidstakerens egen arbeidsinnsats, og ville bortfalt ved et sykefravær|
-|Ferie|Den sykmeldte har hatt ferie, som regnes som lovlig fravær, i beregningsperioden.|
+|Ferie|Arbeidstaker har hatt ferie, som regnes som lovlig fravær, i beregningsperioden|
 |Ferietrekk|Det er gjort trekk i lønn som følge av ferie i én eller flere av månedene i beregningsperioden|
-|Nyansatt|Beskrivelse|
-|NyStilling|Beskrivelse|
-
+|Nyansatt|Arbeidsforholdet har hatt så kort varighet at inntekt ikke er rapportert inntekt til a-ordningen for tre fullstendige kalendermåneder|
+|NyStilling|Arbeidstakeren har startet i en ny stilling i virksomheten|
+| NyStillingsprosent|Arbeidstakeren har fått endret stillingsprosent i arbeidsforholdet|
+|Permisjon|Arbeidstaker har hatt permisjon, som regnes som lovlig fravær, i beregningsperioden|
+|Permittering|Arbeidstaker har vært permitert, som regnes som lovlig fravær, i beregningsperioden|
+|Sykefravaer|Arbeidstakeren har hatt lovlig sykefravær i beregningsperioden|
+|Tariffendring|Inntektsendring som følge av tariffendringer. Skal kun oppgis i forbindelse med korrigert inntektsmelding|
+| VarigLoennsendring|Arbeidstakeren har fått varig lønnsendring i løpet av eller etter beregningsperioden, men før tidspunktet for arbeidsuførhet|
