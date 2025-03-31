@@ -132,3 +132,20 @@ Dersom den ansatte i løpet av beregningsperioden har hatt varig lønnsendring, 
 | :-------------| :----------- |
 |beloep|Endret refusjonsbeløp (beloep = 0 ved stopp av refusjon)|
 |startdato|Startdato for refusjonsendring|
+
+## Arbeidsgiver og arbeidstaker
+
+| Feltnavn      | Beskrivelse|
+| :-------------| :----------- |
+|sykmeldtFnr|fødselsnummer for sykmeldt|
+|arbeidsgiverTlf|Telefonnummer arbeidsgiver|
+|aarsakInnsending|Årsak til innsending (Ny/Endring). Ny inntektsmelding eller korrigering av allerede innsendt inntektsmelding|
+
+## Avsendersystem
+
+| Feltnavn      | Beskrivelse|
+| :-------------| :----------- |
+|systemNavn|Navn på LPS-system|
+| systemVersjon|Versjon av LPS-system|
+
+
