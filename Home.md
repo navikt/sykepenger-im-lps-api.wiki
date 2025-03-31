@@ -125,3 +125,10 @@ Dersom den ansatte i løpet av beregningsperioden har hatt varig lønnsendring, 
 | Feltnavn      | Beskrivelse|
 | :-------------| :----------- |
 |beloepPerMaaned|Dersom arbeidsgiver krever refusjon, skal refusjonsbeløpet oppgis. Beløpet angis som månedsbeløp|
+|endringer|Endringer i refusjon i sykefraværsperioden|
+
+### Endring i refusjon
+| Feltnavn      | Beskrivelse|
+| :-------------| :----------- |
+|beloep|Endret refusjonsbeløp (beloep = 0 ved stopp av refusjon)|
+|startdato|Startdato for refusjonsendring|
