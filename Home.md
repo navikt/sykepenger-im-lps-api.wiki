@@ -28,7 +28,7 @@ Inntektsmeldingen sendes med org.nr for underenhet som avsender.
 Som hovedregel skal arbeidsgiver sende én inntektsmelding for underenheten. Er det flere arbeidsforhold i samme underenhet skal inntekter og gradering av fravær slås sammen og leveres i samme melding.
 
 
-# Enderinger/nye opplysninger
+# Endringer/nye opplysninger
 Hvis arbeidsgiver ønsker å sende inn en melding for å endre tidligere innsendte opplysninger eller gi flere opplysninger enn i tidligere inntektsmelding, så skal det sendes inn en korrigert inntektsmelding. Meldingen skal være komplett og inneholde både opplysningene som er og ikke er endret.
 
 
