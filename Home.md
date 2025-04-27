@@ -12,7 +12,7 @@ Nav oppretter så en **Forespørsel** om **Inntektsmelding** som sendes til den 
 Arbeidsgiver besvarer forespørselen ved å sende inn en Inntektsmelding til Nav. Typisk inneholder denne opplysninger fra Arbeidsgiver om Arbeidsgiverperiode, Inntekt og evt. Refusjon.
 
 Dette APIet gir LPS mulighet til å hente forespørsler og innsendte inntektsmeldinger på vegne av sine kunder (Arbeidsgivere).
-LPS må være registrert som en Systemleverandør i Altinn
+LPS må være registrert som en Systemleverandør i Altinn.
 Arbeidsgiveren må gi LPS samtykke til å opprette en **Systembruker** 
 
 
