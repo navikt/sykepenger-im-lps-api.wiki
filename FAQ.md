@@ -10,7 +10,7 @@
 
 ## Inntektsmelding 
 
-### Vil det være mulig å matche en innsending av inntektsmelding mot én kvittering? 
+**Vil det være mulig å matche en innsending av inntektsmelding mot én kvittering? **
 > Ja, man vil få en inntektsmeldingID ved innsending som kan brukes for å matche med kvittering. 
 
 <br>
