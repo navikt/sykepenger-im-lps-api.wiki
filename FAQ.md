@@ -1,8 +1,8 @@
 ## Forespørsel 
 
 ### Når sendes det ut en forespørsel om inntektsmelding? 
-Normaltilfellet for å sende ut forespørsel er at den sykmeldte har søkt om sykepenger, perioden for sykefraværet går utover arbeidsgiverperioden (16 dager). Dette inkluderer innmeldte egenmeldingsdager.
-Den sykmeldte får mulighet til å søke når perioden for sykmeldingen er ferdig, eller hvis sykefraværet går utover 31 dager (vi deler opp lange sykmeldinger i flere søknader).
+> Normaltilfellet for å sende ut forespørsel er at den sykmeldte har søkt om sykepenger, perioden for sykefraværet går utover arbeidsgiverperioden (16 dager). Dette inkluderer innmeldte egenmeldingsdager.
+> Den sykmeldte får mulighet til å søke når perioden for sykmeldingen er ferdig, eller hvis sykefraværet går utover 31 dager (vi deler opp lange sykmeldinger i flere søknader).
 
 <br>
 
@@ -11,12 +11,12 @@ Den sykmeldte får mulighet til å søke når perioden for sykmeldingen er ferdi
 ## Inntektsmelding 
 
 ### Vil det være mulig å matche en innsending av inntektsmelding mot én kvittering? 
-Ja, man vil få en inntektsmeldingID ved innsending som kan brukes for å matche med kvittering. 
+> Ja, man vil få en inntektsmeldingID ved innsending som kan brukes for å matche med kvittering. 
 
 <br>
 
 ### Har det noe å si at for eksempel agp er i inntektsmeldingen som sendes inn selv om det ikke er forespurt eksplisitt i forespørselen?
-Ja, vi aksepterer agp i inntektsmeldingen selv om den ikke er forespurt. Det skal brukes for å håndtere at arbeidsgiver vet at det er ny arbeidsgiverperiode, selv om Nav i utgangspunktet ikke tror at det skal være ny arbeidsgiverperiode. 
+> Ja, vi aksepterer agp i inntektsmeldingen selv om den ikke er forespurt. Det skal brukes for å håndtere at arbeidsgiver vet at det er ny arbeidsgiverperiode, selv om Nav i utgangspunktet ikke tror at det skal være ny arbeidsgiverperiode. 
 
 <br>
 
