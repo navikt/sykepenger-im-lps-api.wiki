@@ -93,3 +93,16 @@ Status, ID, InnsendtTid, APIversjon, Type, orgnr. fra token.  Dette kan det komm
 **Er det tenkt på noen som helst maskinell mulighet for LPS å få tak i kvittering for innsendt inntektsmelding for de andre ytelsene?**
 > Løsning for dette diskuteres og det vil komme mer informasjon når de som er ansvarlig for de andre ytelsene har kommet lengre. 
 
+## Andre spørsmål
+
+**Blir det fortsatt slik i Altinn3 at det vil kunne bli flere søknader per sykmelding dersom sykmeldingen er lang?**
+> Ja, ingen endringer her.
+
+<br>
+
+**I den gamle Altinn 2 løsningen fantes det en begrensing i antall elementer APIet kunne gi i respons. Om man nådde denne begrensingen fikk man i responsen en header som heter X-Warning-limit-reached. Vil det eksistere lignende begrensinger i det nye APIet og hvordan blir det indikert isåfall?**
+
+> Ja, vi kommer til å innføre en begrensing, og tenker at en slik header er fornuftig å sette da ja. Vår initielle tanke var å begrense max antall til 1000 entiteter per kall. (Åpne for innspill på dette! Feks om antall er for lite/for stort) 
+
+
+
