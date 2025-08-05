@@ -34,9 +34,15 @@ https://github.com/user-attachments/assets/9be5a617-8102-4910-ba18-65a5ed5e6551
 
 
 <br>
+<br>
 
 ### Sekvensdiagram - Happy case
 ![image](https://github.com/user-attachments/assets/e85ecb66-dd26-4226-a86b-afeb66e2e6a9)
 
+<br>
+<br>
+
+### Flytskjema 
+[Flytskjema SykepengerAPI_2025-08-05_12-05-54.pdf](https://github.com/user-attachments/files/21599237/Flytskjema.SykepengerAPI_2025-08-05_12-05-54.pdf)
 
 
