@@ -45,4 +45,30 @@ https://github.com/user-attachments/assets/9be5a617-8102-4910-ba18-65a5ed5e6551
 ### Flytskjema 
 [Flytskjema SykepengerAPI_2025-08-05_12-05-54.pdf](https://github.com/user-attachments/files/21599237/Flytskjema.SykepengerAPI_2025-08-05_12-05-54.pdf)
 
+## Bruk av løpenr og paginering i API-et
 
+Feltet `loepenr` brukes i API-et for å identifisere hver enkelt post og muliggjøre effektiv paginering. Dette feltet har følgende egenskaper:
+
+* løpenr er unik for hver post.
+
+* API-et returnerer liste-resultater sortert stigende etter løpenr.
+
+* Maksimalt 1000 poster returneres per kall.
+
+### Feltet `fraLoepenr` – for paginering
+
+For alle tjenester som returnerer lister, er det nå lagt til et nytt input-felt: `fraLoepenr`.
+
+###  Hvordan fungerer fraLoepenr?
+
+Når du kaller API-et uten å sende inn `fraLoepenr`, vil det returnere de første opptil 1000 postene, sortert stigende på løpenr.
+
+Dersom det finnes flere enn 1000 poster, må du bruke paginering for å hente resten.
+
+**For å hente neste side med data:**
+
+* Finn det siste løpenr fra forrige respons.
+
+* Send dette inn som verdi i fraLoepenr i neste kall.
+
+Dette gjør at API-et returnerer de neste opptil 1000 postene med løpenr større enn verdien du sendte inn.
