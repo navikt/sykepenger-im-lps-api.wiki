@@ -53,7 +53,7 @@ Feltet `loepenr` brukes i API-et for å identifisere hver enkelt post og muliggj
 
 * API-et returnerer liste-resultater sortert stigende etter løpenr.
 
-* Maksimalt 1000 poster returneres per kall.
+* Maksimalt 1000 poster returneres per kall. Dersom det finnes flere enn 1000 resultater, vil API-et legge til headeren `X-Warning-limit-reached` i responsen.
 
 ### Feltet `fraLoepenr` – for paginering
 
@@ -63,7 +63,7 @@ For alle tjenester som returnerer lister, er det nå lagt til et nytt input-felt
 
 Når du kaller API-et uten å sende inn `fraLoepenr`, vil det returnere de første opptil 1000 postene, sortert stigende på løpenr.
 
-Dersom det finnes flere enn 1000 poster, må du bruke paginering for å hente resten.
+Dersom det finnes flere enn 1000 poster, må du bruke paginering for å hente resten. I slike tilfeller vil API-et legge til headeren `X-Warning-limit-reached` i responsen.
 
 **For å hente neste side med data:**
 
