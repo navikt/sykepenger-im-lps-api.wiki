@@ -7,30 +7,51 @@ sequenceDiagram
         participant Saksbehandling as Saksbehandlingssystem
     end
 
+    
     LPS->>SykepengerAPI: Hent sykmeldinger
-    SykepengerAPI-->>LPS: 
+    activate SykepengerAPI
+    SykepengerAPI-->>LPS:⠀
+    deactivate SykepengerAPI
+
     LPS->>SykepengerAPI: Hent sykepengesøknader
-    SykepengerAPI-->>LPS: 
+    activate SykepengerAPI
+    SykepengerAPI-->>LPS:⠀
+    deactivate SykepengerAPI
     
     Saksbehandling->>SykepengerAPI: Ny forespørsel om inntektsmelding
+    activate SykepengerAPI
     LPS->>SykepengerAPI: Hent forespørsler
-    SykepengerAPI-->>LPS: 
+    SykepengerAPI-->>LPS: ⠀
+    deactivate SykepengerAPI
     
     LPS->>SykepengerAPI: Send inntektsmelding
+    activate SykepengerAPI
     SykepengerAPI->>SykepengerAPI: Enkel validering
     SykepengerAPI-->>LPS: Innsending vellykket
-    SykepengerAPI->>Backend:
+    
+    activate Backend
+    SykepengerAPI->>+Backend:
+    deactivate SykepengerAPI
     Backend->>Backend: Forretningsvalidering
-    
-    LPS->>SykepengerAPI: Hent inntektsmelding
+    LPS->>+SykepengerAPI: Hent inntektsmelding
     SykepengerAPI-->>LPS: Status MOTTATT
+    deactivate SykepengerAPI
     Backend->>Saksbehandling:
+
+    activate Saksbehandling
     Saksbehandling->>Saksbehandling: Inntektsmelding mottatt – Saksbehandling starter
-    Backend->>SykepengerAPI:
     
+    activate SykepengerAPI
+    Backend->>SykepengerAPI:
+    deactivate Backend
     SykepengerAPI->>SykepengerAPI: Oppdater status
-    LPS->>SykepengerAPI: Hent inntektsmelding
-    SykepengerAPI-->>LPS: Status GODKJENT
-    LPS->>SykepengerAPI: Hent forespørsel
-    SykepengerAPI-->>LPS: Status BESVART
+    deactivate SykepengerAPI
+    
+    LPS->>+SykepengerAPI: Hent inntektsmelding
+    SykepengerAPI-->>-LPS: Status GODKJENT
+    
+    LPS->>+SykepengerAPI: Hent forespørsel
+    SykepengerAPI-->>-LPS: Status BESVART
+    
+    deactivate Saksbehandling
 ```
