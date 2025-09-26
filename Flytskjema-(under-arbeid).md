@@ -39,7 +39,7 @@ sequenceDiagram
     Backend->>Saksbehandling:
 
     activate Saksbehandling
-    Saksbehandling->>Saksbehandling: Inntektsmelding mottatt – Saksbehandling starter
+    Saksbehandling->>Saksbehandling: Inntektsmelding godtatt – Saksbehandling starter
     
     activate SykepengerAPI
     Backend->>SykepengerAPI:
