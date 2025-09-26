@@ -57,7 +57,7 @@ sequenceDiagram
     deactivate Saksbehandling
 ```
 
-### Feilende (etterfulgt av vellykket) innsending av inntektsmelding
+### Feilet (etterfulgt av vellykket) innsending av inntektsmelding
 ```mermaid
 sequenceDiagram
     participant LPS
