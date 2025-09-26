@@ -1,4 +1,4 @@
-### Flyt for vellykket innsending av inntektsmelding
+### Vellykket innsending av inntektsmelding
 ```mermaid
 sequenceDiagram
     participant LPS
@@ -57,7 +57,7 @@ sequenceDiagram
     deactivate Saksbehandling
 ```
 
-### Flyt for feilende (etterfulgt av vellykket) innsending av inntektsmelding
+### Feilende (etterfulgt av vellykket) innsending av inntektsmelding
 ```mermaid
 sequenceDiagram
     participant LPS
