@@ -2,8 +2,7 @@
 
 Dette dokumentet regulerer bruk av Navs API for sykepenger. Ved å bruke API-et samtykker man til å følge disse vilkårene. Hvis man ikke aksepterer disse vilkårene, må man avstå fra å bruke API-et. Det vil da kun være mulig å bruke arbeidsgiverportalen på nav.no og Altinn for tjenestene som API-et leverer.  
 
-
-[Bruksvilkår - Nav sitt API for sykepenger - V1.pdf](https://github.com/user-attachments/files/22593255/Bruksvilkar.-.Nav.sitt.API.for.sykepenger.-.V1.pdf)
+[Bruksvilkar.-.Nav.sitt.API.for.sykepenger.-.V1.pdf](https://github.com/user-attachments/files/22595660/Bruksvilkar.-.Nav.sitt.API.for.sykepenger.-.V1.pdf)
 
 <br>
 
