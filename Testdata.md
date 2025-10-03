@@ -24,7 +24,16 @@ Inne på Altinn-siden må du finne orgnummer til underenheten til virksomheten d
 ## Opprette sykmeldte i Dolly
 
 ## Sende sykmelding til arbeidsgiver
+- URL: https://www.ekstern.dev.nav.no/syk/sykefravaer
+- Logg på med "Ditt sykefravær" med "TestID på høyt nivå" og legg inn fnr for den sykmeldte du har opprettet i Dolly
+- Hent opp sykmeldingen, fyll ut eventuelle egenmeldingsdager, hent opp riktig arbeidsgiver og send sykmelding
+
 
 ## Opprette søknad
+- Når du har sendt sykmelding til arbeidsgiver opprettes det automatisk en søknad på "Ditt sykefravær"
+- Hent opp søknaden og fyll den ut
+- Søknaden sendes til arbeidsgiver og dersom egenmeldingsdager + sykmeldingsperiode overstiger 16 dager, sendes/tilgjengliggjøres det en forespørsel om inntektsmelding
+
 
 ## Se/sjekke forespørsel på Nav.no
+Du kan sjekke at det ligger en forespørsel på nav.no ved å legge 
