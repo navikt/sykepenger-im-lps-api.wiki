@@ -27,13 +27,19 @@ Inne på Altinn-siden må du finne orgnummer til underenheten til virksomheten d
 - URL: https://www.ekstern.dev.nav.no/syk/sykefravaer
 - Logg på med "Ditt sykefravær" med "TestID på høyt nivå" og legg inn fnr for den sykmeldte du har opprettet i Dolly
 - Hent opp sykmeldingen, fyll ut eventuelle egenmeldingsdager, hent opp riktig arbeidsgiver og send sykmelding
+- Sykmeldingen kan hentes via API
 
 
 ## Opprette søknad
 - Når du har sendt sykmelding til arbeidsgiver opprettes det automatisk en søknad på "Ditt sykefravær"
 - Hent opp søknaden og fyll den ut
 - Søknaden sendes til arbeidsgiver og dersom egenmeldingsdager + sykmeldingsperiode overstiger 16 dager, sendes/tilgjengliggjøres det en forespørsel om inntektsmelding
+- Søknaden kan hentes via API
+- Forespørselen kan hentes via API og besvares med innsending av inntektsmeling via API.
 
 
 ## Se/sjekke forespørsel på Nav.no
-Du kan sjekke at det ligger en forespørsel på nav.no ved å legge 
+Du kan sjekke at det ligger en forespørsel på nav.no ved å logge deg inn på arbeidsgiversiden på nav.no.
+- URL:https://arbeidsgiver.ekstern.dev.nav.no/min-side-arbeidsgiver/
+- Logg på med "TestId på nivå høyt" og legg inn fnr for daglig leder
+- Forespørselen ligger tilgjengelig i saksoversikten
