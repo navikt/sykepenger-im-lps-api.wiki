@@ -92,10 +92,22 @@ I dolly kan du nå fritt opprette sykmeldte personer.
 Velg gruppen du ønsker å opprette personer i, og klikk på "Opprett personer", "Ny person", velg "Identtype" (fnr/dnr) og antall personer du ønsker å opprette. Hvis du tidligere har laget en mal, kan du knytte bestillingen til denne ved å velge "Opprett fra mal" og deretter aktuell mal fra nedtrekkslisten.
 Klikk på "Videre"
 
+<img width="989" height="812" alt="Skjermbilde 2025-10-13 kl  13 57 04" src="https://github.com/user-attachments/assets/9cf82396-1097-486d-b607-0dd9358a8637" />
+
+
 I neste bilde skal du legge inn egenskaper til de sykmeldte personene du oppretter. Det er tre ting du må ha med på testpersonene du oppretter (resten er valgfritt):
 - Arbeidsforhold (Aa-reg) - Har arbeidsforhold (Under "Arbeid og inntekt")
 - A-ordningen (Inntektstub) - Har inntekt (Under "Arbeid og inntekt")
 - Har ny sykmelding (Under "Sykdom og skade")
+
+Klikk på "Videre"
+
+<img width="1559" height="982" alt="Skjermbilde 2025-10-13 kl  14 00 36" src="https://github.com/user-attachments/assets/47e034a1-0fa9-4b19-a865-60cd1ca8ec2c" />
+
+Under "Arbeidsforhold" velger du "Skriv inn org.nr" i menyen over, og skriver inn org.nr på underenheten der den sykmeldte har arbeidsforholdet sitt. Legg inn et valgfritt yrke fra nedtrekksmenyen for yrker.
+
+Gå til seksjonen for "A-ordningen (Inntektstub)"
+
 
 ## Sende sykmelding til arbeidsgiver
 - URL: https://www.ekstern.dev.nav.no/syk/sykefravaer
