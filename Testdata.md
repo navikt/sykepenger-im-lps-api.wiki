@@ -7,6 +7,14 @@ Team Dolly legger organisasjonsnummeret inn i en tabell i Dolly som er koblet ti
 3. Deretter kan du logge inn i Dolly via denne lenken: https://dolly.ekstern.dev.nav.no/login (logg inn med BankId)
 4. Første gang du logger inn, blir du bedt om å fylle inn noen opplysninger. Dette gjøres bare én gang — ved senere innlogginger slipper du dette steget.
 
+## Opprette gruppe i Dolly
+Det kan være lurt å gruppere testpersonene du oppretter. Det gjør det enklere å holde orden.
+
+
+
+Klikk på "Ny gruppe", legg inn navn på gruppen og beskriv hensikten med gruppen. Klikk på "Opprett og gå til gruppe"
+
+### 
 
 ## Opprette testarbeidsgiver i altinn
 
