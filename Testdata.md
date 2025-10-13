@@ -1,56 +1,51 @@
 ## Bestille tilgang til Nav sin testdataapplikasjon Dolly
 
 ### Slik bestiller du tilgang til Dolly
-1. Send inn organisasjonsnummeret på leverandøren av sluttbrukersystemet (hovedenhet)  til e-postadressen: dolly@nav.no
+1. Send organisasjonsnummeret til leverandøren av sluttbrukersystemet (hovedenhet) på e-post til: dolly@nav.no
 
 Team Dolly legger organisasjonsnummeret inn i en tabell i Dolly som er koblet til Altinn.
 
-2. Når du har fått bekreftelse på at organisasjonsnummeret er registrert, må den som er Altinn-ansvarlig (eller den som har fått delegert dette ansvaret) logge seg inn i Altinn og gi hver enkelt relevant ansatt eller innleid person tilgang til tjenesten «NAVs Dolly for samarbeidspartnere».
+2. Når du har fått bekreftelse på at organisasjonsnummeret er registrert, må den som er ansvarlig for Altinn (eller en delegert person) logge seg inn på Altinn og gi hver relevant ansatt eller konsulent tilgang til tjenesten «NAVs Dolly for samarbeidspartnere».
 
-3. Deretter kan du logge inn i Dolly via denne lenken: https://dolly.ekstern.dev.nav.no/login (logg inn med BankId)
+3. Deretter kan du logge inn i Dolly via lenken: https://dolly.ekstern.dev.nav.no/login (innlogging med BankID).
 
-4. Første gang du logger inn, blir du bedt om å fylle inn noen opplysninger. Dette gjøres bare én gang — ved senere innlogginger slipper du dette steget.
+4. Ved første innlogging vil du bli bedt om å fylle inn noen opplysninger — dette gjøres kun én gang. Ved senere innlogginger slipper du dette steget.
 
 
 
 ## Opprette gruppe i Dolly
-Det kan være lurt å gruppere testpersonene du oppretter. Det gjør det enklere å holde orden.
+
+For å holde orden kan det være lurt å gruppere testpersonene du oppretter:
 
 
 
 <img width="964" height="359" alt="Skjermbilde 2025-10-13 kl  07 32 56" src="https://github.com/user-attachments/assets/1aab5c7f-de57-4cc7-b5cd-2dcf365c08bb" />
 
+- Klikk «Ny gruppe», gi den et navn og beskriv formålet.
+- Klikk «Opprett og gå til gruppe».
 
-
-Klikk på "Ny gruppe", legg inn navn på gruppen og beskriv hensikten med gruppen. Klikk på "Opprett og gå til gruppe"
 
 
 
 
 ## Opprette testarbeidsgiver i altinn
 
-Hvis dere ikke allerede har en arbeidsgiver i Altinn dere kan teste med, kan dere hente en tilfeldig arbeidsgiver i Altinn.
-
-- URL: https://info.tt02.altinn.no og klikk på 
-- Klikk på "Logg inn" og velg "TestId på høyt nivå"
-
-
-
 <img width="581" height="893" alt="Skjermbilde 2025-10-03 kl  08 43 10" src="https://github.com/user-attachments/assets/c6ad6507-bf37-40b3-9dc5-96ea91899b6d" />
 
 
-
-- Klikk på "Hent tilfeldig daglig leder" og noter ned fnr på daglig leder, orgnummer på virksomhet
 
 
 
 <img width="981" height="394" alt="Skjermbilde 2025-10-03 kl  08 49 08" src="https://github.com/user-attachments/assets/c497a7a6-1735-4888-938a-776418a11c22" />
 
 
+Hvis dere ikke allerede har en arbeidsgiver å teste med i Altinn, kan dere hente en tilfeldig arbeidsgiver:
+- Gå til https://info.tt02.altinn.no og logg inn med «TestID på høyt nivå».
+- Klikk “Hent tilfeldig daglig leder” og noter fødselsnummer og organisasjonsnummer på virksomheten.
+- Autentiser deg i Altinn og finn organisasjonsnummeret for underenheten — dette er arbeidsgiveren dere knytter testsykmeldte til i Dolly.
 
-- Klikk på "Autentiser"
 
-Inne på Altinn-siden må du finne orgnummer til underenheten til virksomheten du har logget inn på. Det er dette orgnummeret som vil være arbeidsgiveren du skal knytte testsykmeldte til i Dolly.
+
 
 ## Importere representant (Daglig leder) for testarbeidsgiver i Dolly
 
