@@ -36,6 +36,11 @@ Hvis dere ikke allerede har en arbeidsgiver i Altinn dere kan teste med, kan der
 Inne på Altinn-siden må du finne orgnummer til underenheten til virksomheten du har logget inn på. Det er dette orgnummeret som vil være arbeidsgiveren du skal knytte testsykmeldte til i Dolly.
 
 ## Importere representant for testarbeidsgiver i Dolly
+For at testarbeidsgiveren dere bruker skal fungere med NAVs applikasjoner, må den som er registrert som daglig leder for testarbeidsgiveren importeres i Dolly.
+<img width="1217" height="332" alt="Skjermbilde 2025-10-13 kl  07 41 23" src="https://github.com/user-attachments/assets/6bd3073c-6c23-414b-941e-751f41fcba39" />
+
+Klikk på "Finn person" i topp-menyen, og velg "Søk i Tenor (Test-Norge)".
+
 
 ## Opprette sykmeldte i Dolly
 
