@@ -1,11 +1,16 @@
 ## Bestille tilgang til Nav sin testdataapplikasjon Dolly
 
 ### Slik bestiller du tilgang til Dolly
-1. Send inn organisasjonsnummeret på leverandøren av sluttbrukersystemet (hovedenhet)  til e-postadressen: 
+1. Send inn organisasjonsnummeret på leverandøren av sluttbrukersystemet (hovedenhet)  til e-postadressen:
+
 Team Dolly legger organisasjonsnummeret inn i en tabell i Dolly som er koblet til Altinn.
+
 2. Når du har fått bekreftelse på at organisasjonsnummeret er registrert, må den som er Altinn-ansvarlig (eller den som har fått delegert dette ansvaret) logge seg inn i Altinn og gi hver enkelt relevant ansatt eller innleid person tilgang til tjenesten «NAVs Dolly for samarbeidspartnere».
+
 3. Deretter kan du logge inn i Dolly via denne lenken: https://dolly.ekstern.dev.nav.no/login (logg inn med BankId)
+
 4. Første gang du logger inn, blir du bedt om å fylle inn noen opplysninger. Dette gjøres bare én gang — ved senere innlogginger slipper du dette steget.
+
 
 ## Opprette gruppe i Dolly
 Det kan være lurt å gruppere testpersonene du oppretter. Det gjør det enklere å holde orden.
