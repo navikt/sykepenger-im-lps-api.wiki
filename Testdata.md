@@ -108,6 +108,24 @@ Under "Arbeidsforhold" velger du "Skriv inn org.nr" i menyen over, og skriver in
 
 Gå til seksjonen for "A-ordningen (Inntektstub)"
 
+<img width="1558" height="649" alt="Skjermbilde 2025-10-13 kl  16 08 03" src="https://github.com/user-attachments/assets/dea05bca-889f-4b37-89d0-321f6c03bdfd" />
+
+- Velg måned for siste rapporte inntekt (vanligvis gjeldende måned) i feltet "ÅR/MÅNED"
+- Velg antall måneder fra dagens dato og bakover det skal rapporteres inntekt for i feltet "GENERER X MND TILBAKE I TID" (i eksempelet er det satt opp 12 med/et år)
+- Legg inn rapporteringstidspunkt (valgfritt)
+- Velg "Skriv inn org.nr"
+- Legg inn inntekt i feltet "BELØP" (dette vil gi lik inntekt i alle månedene definert i "GENERER X MND TILBAKE I TID")
+- Legg inn opptjening start slutt (valgfritt)
+
+Gå videre til seksjonen for "Sykmelding"
+
+<img width="1558" height="391" alt="Skjermbilde 2025-10-13 kl  16 10 14" src="https://github.com/user-attachments/assets/28e16993-beb0-4c7b-8010-8691c8a67d26" />
+
+Legg inn en eller flere perioder sykmeldingen skal gjelde for.
+
+Klikk på "Videre"
+
+
 
 ## Sende sykmelding til arbeidsgiver
 - URL: https://www.ekstern.dev.nav.no/syk/sykefravaer
