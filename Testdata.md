@@ -35,11 +35,52 @@ Hvis dere ikke allerede har en arbeidsgiver i Altinn dere kan teste med, kan der
 
 Inne på Altinn-siden må du finne orgnummer til underenheten til virksomheten du har logget inn på. Det er dette orgnummeret som vil være arbeidsgiveren du skal knytte testsykmeldte til i Dolly.
 
-## Importere representant for testarbeidsgiver i Dolly
+## Importere representant (Daglig leder) for testarbeidsgiver i Dolly
 For at testarbeidsgiveren dere bruker skal fungere med NAVs applikasjoner, må den som er registrert som daglig leder for testarbeidsgiveren importeres i Dolly.
 <img width="1217" height="332" alt="Skjermbilde 2025-10-13 kl  07 41 23" src="https://github.com/user-attachments/assets/6bd3073c-6c23-414b-941e-751f41fcba39" />
 
 Klikk på "Finn person" i topp-menyen, og velg "Søk i Tenor (Test-Norge)".
+<img width="1658" height="513" alt="Skjermbilde 2025-10-13 kl  08 14 21" src="https://github.com/user-attachments/assets/00dc60e8-d592-4279-9dc5-0a5d8f11a933" />
+
+
+Legg inn fnr/dnr på personen i feltet "Fødselsnummer/D-nummer" og klikk på "Gå til treff" knappen på venstre side.
+
+<img width="1665" height="584" alt="Skjermbilde 2025-10-13 kl  08 17 34" src="https://github.com/user-attachments/assets/7cbcb27a-916b-4cf7-83fa-774f4dfef074" />
+
+Huk av personen som du skal importere, og klikk på knappen "Importer 1 valgt person"
+
+
+
+<img width="1578" height="550" alt="Skjermbilde 2025-10-13 kl  08 19 17" src="https://github.com/user-attachments/assets/3ae8d70c-d710-4bde-9e27-66e12bd242dc" />
+
+Koble deretter personen til gruppen du har opprettet tidligere, og klikk på "Videre"
+
+
+<img width="1448" height="1232" alt="Skjermbilde 2025-10-13 kl  08 21 04" src="https://github.com/user-attachments/assets/59aabd58-beef-4253-b4d2-16c673c49a1e" />
+
+Nå kan du legge inn egenskaper på personen du skal importere. Det viktigste er at du krysser av for "Har arbeidsforhold" under "Arbeid og inntekt". Klikk på "Videre"
+
+
+
+<img width="1578" height="738" alt="Skjermbilde 2025-10-13 kl  08 23 55" src="https://github.com/user-attachments/assets/8eccaac8-48b0-4d3d-8644-6542155cd2f5" />
+
+Under "Arbeidsforhold" velger du "Skriv inn org.nr" og legg inn organisasjonsnummeret på underenheten til testarbeidsgiveren du har opprettet tidligere.
+
+
+
+<img width="1567" height="738" alt="Skjermbilde 2025-10-13 kl  08 27 23" src="https://github.com/user-attachments/assets/b8a0e6a3-b800-47ee-9322-3abe43e70ef0" />
+
+Velg "Yrke" og klikk deretter på "Videre"
+
+
+<img width="1567" height="607" alt="Skjermbilde 2025-10-13 kl  08 29 00" src="https://github.com/user-attachments/assets/1f0dc9e8-d712-4a95-8003-45ff0e96d783" />
+
+Du skal importere testpersonen til miljøene Q1 og Q2. Huk av for disse og klikk deretter på "Importer og opprett".
+
+
+<img width="1567" height="607" alt="Skjermbilde 2025-10-13 kl  08 29 00" src="https://github.com/user-attachments/assets/c22845d5-cf72-4396-b957-30ab728e20e2" />
+
+Sjekk at personen ble opprettet ok.
 
 
 ## Opprette sykmeldte i Dolly
