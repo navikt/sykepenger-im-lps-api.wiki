@@ -10,6 +10,7 @@ Team Dolly legger organisasjonsnummeret inn i en tabell i Dolly som er koblet ti
 ## Opprette gruppe i Dolly
 Det kan være lurt å gruppere testpersonene du oppretter. Det gjør det enklere å holde orden.
 
+<img width="964" height="359" alt="Skjermbilde 2025-10-13 kl  07 32 56" src="https://github.com/user-attachments/assets/1aab5c7f-de57-4cc7-b5cd-2dcf365c08bb" />
 
 
 Klikk på "Ny gruppe", legg inn navn på gruppen og beskriv hensikten med gruppen. Klikk på "Opprett og gå til gruppe"
