@@ -64,24 +64,20 @@ Nå kan du legge inn egenskaper på personen du skal importere. Det viktigste er
 
 <img width="1578" height="738" alt="Skjermbilde 2025-10-13 kl  08 23 55" src="https://github.com/user-attachments/assets/8eccaac8-48b0-4d3d-8644-6542155cd2f5" />
 
-Under "Arbeidsforhold" velger du "Skriv inn org.nr" og legg inn organisasjonsnummeret på underenheten til testarbeidsgiveren du har opprettet tidligere.
-
-
+Under "Arbeidsforhold" velger du "Skriv inn org.nr" og legg inn organisasjonsnummeret på underenheten til testarbeidsgiveren du har opprettet tidligere. Velg "Yrke" og klikk deretter på "Videre"
 
 <img width="1567" height="738" alt="Skjermbilde 2025-10-13 kl  08 27 23" src="https://github.com/user-attachments/assets/b8a0e6a3-b800-47ee-9322-3abe43e70ef0" />
 
-Velg "Yrke" og klikk deretter på "Videre"
-
-
-<img width="1567" height="607" alt="Skjermbilde 2025-10-13 kl  08 29 00" src="https://github.com/user-attachments/assets/1f0dc9e8-d712-4a95-8003-45ff0e96d783" />
 
 Du skal importere testpersonen til miljøene Q1 og Q2. Huk av for disse og klikk deretter på "Importer og opprett".
 
+<img width="1567" height="607" alt="Skjermbilde 2025-10-13 kl  08 29 00" src="https://github.com/user-attachments/assets/1f0dc9e8-d712-4a95-8003-45ff0e96d783" />
 
-<img width="1567" height="607" alt="Skjermbilde 2025-10-13 kl  08 29 00" src="https://github.com/user-attachments/assets/c22845d5-cf72-4396-b957-30ab728e20e2" />
+
 
 Sjekk at personen ble opprettet ok.
 
+<img width="1567" height="607" alt="Skjermbilde 2025-10-13 kl  08 29 00" src="https://github.com/user-attachments/assets/c22845d5-cf72-4396-b957-30ab728e20e2" />
 
 ## Opprette sykmeldte i Dolly
 
