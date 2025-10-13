@@ -84,6 +84,18 @@ Sjekk at personen ble opprettet ok.
 
 
 ## Opprette sykmeldte i Dolly
+I dolly kan du nå fritt opprette sykmeldte personer.
+
+<img width="1574" height="916" alt="Skjermbilde 2025-10-13 kl  11 02 00" src="https://github.com/user-attachments/assets/2626e323-9d04-4b3c-8fcb-987491f38a3f" />
+
+
+Velg gruppen du ønsker å opprette personer i, og klikk på "Opprett personer", "Ny person", velg "Identtype" (fnr/dnr) og antall personer du ønsker å opprette. Hvis du tidligere har laget en mal, kan du knytte bestillingen til denne ved å velge "Opprett fra mal" og deretter aktuell mal fra nedtrekkslisten.
+Klikk på "Videre"
+
+I neste bilde skal du legge inn egenskaper til de sykmeldte personene du oppretter. Det er tre ting du må ha med på testpersonene du oppretter (resten er valgfritt):
+- Arbeidsforhold (Aa-reg) - Har arbeidsforhold (Under "Arbeid og inntekt")
+- A-ordningen (Inntektstub) - Har inntekt (Under "Arbeid og inntekt")
+- Har ny sykmelding (Under "Sykdom og skade")
 
 ## Sende sykmelding til arbeidsgiver
 - URL: https://www.ekstern.dev.nav.no/syk/sykefravaer
