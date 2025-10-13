@@ -125,6 +125,14 @@ Legg inn en eller flere perioder sykmeldingen skal gjelde for.
 
 Klikk på "Videre"
 
+<img width="1558" height="1081" alt="Skjermbilde 2025-10-13 kl  16 14 54" src="https://github.com/user-attachments/assets/4daa0dfc-5597-4869-aa94-7560da939bc8" />
+
+
+Velg milj Q1 og Q2 og klikk på opprettet.
+
+
+Sjekk at testpersonene opprettes ok.
+
 
 
 ## Sende sykmelding til arbeidsgiver
