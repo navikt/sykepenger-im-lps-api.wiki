@@ -77,7 +77,6 @@ Du skal importere testpersonen til miljøene Q1 og Q2. Huk av for disse og klikk
 
 Sjekk at personen ble opprettet ok.
 
-<img width="1567" height="607" alt="Skjermbilde 2025-10-13 kl  08 29 00" src="https://github.com/user-attachments/assets/c22845d5-cf72-4396-b957-30ab728e20e2" />
 
 ## Opprette sykmeldte i Dolly
 
