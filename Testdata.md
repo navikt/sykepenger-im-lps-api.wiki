@@ -1,7 +1,7 @@
 ## Bestille tilgang til Nav sin testdataapplikasjon Dolly
 
 ### Slik bestiller du tilgang til Dolly
-1. Send inn organisasjonsnummeret på leverandøren av sluttbrukersystemet (hovedenhet)  til e-postadressen:
+1. Send inn organisasjonsnummeret på leverandøren av sluttbrukersystemet (hovedenhet)  til e-postadressen: dolly@nav.no
 
 Team Dolly legger organisasjonsnummeret inn i en tabell i Dolly som er koblet til Altinn.
 
