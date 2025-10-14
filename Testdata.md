@@ -7,7 +7,7 @@ Team Dolly legger organisasjonsnummeret inn i en tabell i Dolly som er koblet ti
 
 2. Når du har fått bekreftelse på at organisasjonsnummeret er registrert, må den som er ansvarlig for Altinn (eller en delegert person) logge seg inn på Altinn og gi hver relevant ansatt eller konsulent tilgang til tjenesten «NAVs Dolly for samarbeidspartnere».
 
-3. Deretter kan du logge inn i Dolly via lenken: https://dolly.ekstern.dev.nav.no/login (innlogging med BankID).
+3. Logg inn i [Dolly](https://dolly.ekstern.dev.nav.no/login) (innlogging med BankID).
 
 4. Ved første innlogging vil du bli bedt om å fylle inn noen opplysninger — dette gjøres kun én gang. Ved senere innlogginger slipper du dette steget.
 
@@ -27,7 +27,6 @@ For å holde orden kan det være lurt å gruppere testpersonene du oppretter:
 
 
 
-
 ## Opprette testarbeidsgiver i altinn
 
 <img width="581" height="893" alt="Skjermbilde 2025-10-03 kl  08 43 10" src="https://github.com/user-attachments/assets/c6ad6507-bf37-40b3-9dc5-96ea91899b6d" />
@@ -40,7 +39,7 @@ For å holde orden kan det være lurt å gruppere testpersonene du oppretter:
 
 
 Hvis dere ikke allerede har en arbeidsgiver å teste med i Altinn, kan dere hente en tilfeldig arbeidsgiver:
-- Gå til https://info.tt02.altinn.no og logg inn med «TestID på høyt nivå».
+- Gå til [altinn tt02](https://info.tt02.altinn.no) og logg inn med «TestID på høyt nivå».
 - Klikk “Hent tilfeldig daglig leder” og noter fødselsnummer og organisasjonsnummer på virksomheten.
 - Autentiser deg i Altinn og finn organisasjonsnummeret for underenheten — dette er arbeidsgiveren dere knytter testsykmeldte til i Dolly.
 
@@ -49,7 +48,7 @@ Hvis dere ikke allerede har en arbeidsgiver å teste med i Altinn, kan dere hent
 
 ## Importere representant (Daglig leder) for testarbeidsgiver i Dolly
 
-For at testarbeidsgiveren dere bruker skal fungere med NAVs applikasjoner, må den som er registrert som daglig leder for testarbeidsgiveren importeres i Dolly.
+For at testarbeidsgiveren skal fungere med NAVs applikasjoner:
 
 
 
@@ -57,7 +56,7 @@ For at testarbeidsgiveren dere bruker skal fungere med NAVs applikasjoner, må d
 
 
 
-Klikk på "Finn person" i topp-menyen, og velg "Søk i Tenor (Test-Norge)".
+Dolly: klikk «Finn person» og velg «Søk i Tenor (Test-Norge)».
 
 
 
@@ -65,7 +64,7 @@ Klikk på "Finn person" i topp-menyen, og velg "Søk i Tenor (Test-Norge)".
 
 
 
-Legg inn fnr/dnr på personen i feltet "Fødselsnummer/D-nummer" og klikk på "Gå til treff" knappen på venstre side.
+Skriv inn fødselsnummer/D-nummer og klikk «Gå til treff».
 
 
 
@@ -73,7 +72,7 @@ Legg inn fnr/dnr på personen i feltet "Fødselsnummer/D-nummer" og klikk på "G
 
 
 
-Huk av personen som du skal importere, og klikk på knappen "Importer 1 valgt person"
+Huk av personen og klikk «Importer 1 valgt person».
 
 
 
@@ -81,7 +80,7 @@ Huk av personen som du skal importere, og klikk på knappen "Importer 1 valgt pe
 
 
 
-Koble deretter personen til gruppen du har opprettet tidligere, og klikk på "Videre"
+Knytt personen til gruppen du opprettet, og klikk «Videre».
 
 
 
@@ -89,7 +88,7 @@ Koble deretter personen til gruppen du har opprettet tidligere, og klikk på "Vi
 
 
 
-Nå kan du legge inn egenskaper på personen du skal importere. Det viktigste er at du krysser av for "Har arbeidsforhold" under "Arbeid og inntekt". Klikk på "Videre"
+Kryss av “Har arbeidsforhold” under «Arbeid og inntekt», og klikk «Videre».
 
 
 
@@ -97,7 +96,7 @@ Nå kan du legge inn egenskaper på personen du skal importere. Det viktigste er
 
 
 
-Under "Arbeidsforhold" velger du "Skriv inn org.nr" og legg inn organisasjonsnummeret på underenheten til testarbeidsgiveren du har opprettet tidligere. Velg "Yrke" og klikk deretter på "Videre"
+Under «Arbeidsforhold» velger du “Skriv inn org.nr” og oppgir underenhetens organisasjonsnummer. Velg yrke og klikk «Videre».
 
 
 
@@ -106,7 +105,7 @@ Under "Arbeidsforhold" velger du "Skriv inn org.nr" og legg inn organisasjonsnum
 
 
 
-Du skal importere testpersonen til miljøene Q1 og Q2. Huk av for disse og klikk deretter på "Importer og opprett".
+Huk av for miljøene Q1 og Q2, og trykk «Importer og opprett».
 
 
 
@@ -114,11 +113,11 @@ Du skal importere testpersonen til miljøene Q1 og Q2. Huk av for disse og klikk
 
 
 
-Sjekk at personen ble opprettet ok.
+Sjekk at personen ble opprettet korrekt.
 
 
 ## Opprette sykmeldte i Dolly
-I dolly kan du nå fritt opprette sykmeldte personer.
+Nå kan du opprette testpersoner som sykmeldte:
 
 
 
@@ -127,9 +126,12 @@ I dolly kan du nå fritt opprette sykmeldte personer.
 
 
 
-Velg gruppen du ønsker å opprette personer i, og klikk på "Opprett personer", "Ny person", velg "Identtype" (fnr/dnr) og antall personer du ønsker å opprette. Hvis du tidligere har laget en mal, kan du knytte bestillingen til denne ved å velge "Opprett fra mal" og deretter aktuell mal fra nedtrekkslisten.
+- Velg gruppen du ønsker å opprette personer i, klikk «Opprett personer» → «Ny person».
+- Velg “Identtype” (fnr eller dnr) og antall personer.
+- Hvis du har en mal, kan du velge “Opprett fra mal” og velge mal fra nedtrekkslisten.
+- Klikk «Videre».
 
-Klikk på "Videre"
+
 
 
 
@@ -137,10 +139,11 @@ Klikk på "Videre"
 
 
 
-I neste bilde skal du legge inn egenskaper til de sykmeldte personene du oppretter. Det er tre ting du må ha med på testpersonene du oppretter (resten er valgfritt):
-- Arbeidsforhold (Aa-reg) - Har arbeidsforhold (Under "Arbeid og inntekt")
-- A-ordningen (Inntektstub) - Har inntekt (Under "Arbeid og inntekt")
-- Har ny sykmelding (Under "Sykdom og skade")
+I neste skjermbilde må du angi egenskaper for testpersonene. De tre obligatoriske feltene er:
+- Arbeidsforhold (Aa-register) – “Har arbeidsforhold”
+- A-ordningen (Inntektstub) – “Har inntekt”
+- Ny sykmelding – kryss av under «Sykdom og skade»
+
 
 
 Klikk på "Videre"
@@ -151,7 +154,7 @@ Klikk på "Videre"
 
 
 
-Under "Arbeidsforhold" velger du "Skriv inn org.nr" i menyen over, og skriver inn org.nr på underenheten der den sykmeldte har arbeidsforholdet sitt. Legg inn et valgfritt yrke fra nedtrekksmenyen for yrker.
+Under «Arbeidsforhold» angir du organisasjonsnummeret til underenheten der den sykmeldte har sitt arbeidsforhold. Velg yrke.
 
 Gå til seksjonen for "A-ordningen (Inntektstub)"
 
@@ -160,23 +163,24 @@ Gå til seksjonen for "A-ordningen (Inntektstub)"
 <img width="1558" height="649" alt="Skjermbilde 2025-10-13 kl  16 08 03" src="https://github.com/user-attachments/assets/dea05bca-889f-4b37-89d0-321f6c03bdfd" />
 
 
+Under «A-ordningen (Inntektstub)»:
+- Velg år/måned for siste rapporterte inntekt (typisk gjeldende måned).
+- Angi hvor mange måneder bakover inntekten skal genereres (for eksempel 12 måneder).
+- (Valgfritt) angi rapporteringstidspunkt.
+- Velg “Skriv inn org.nr” og oppgi organisasjonsnummer.
+- Angi inntekt i “BELØP” (samme beløp for alle måneder du oppretter).
+- (Valgfritt) angi start/slutt for opptjening.
 
-- Velg måned for siste rapporte inntekt (vanligvis gjeldende måned) i feltet "ÅR/MÅNED"
-- Velg antall måneder fra dagens dato og bakover det skal rapporteres inntekt for i feltet "GENERER X MND TILBAKE I TID" (i eksempelet er det satt opp 12 med/et år)
-- Legg inn rapporteringstidspunkt (valgfritt)
-- Velg "Skriv inn org.nr"
-- Legg inn inntekt i feltet "BELØP" (dette vil gi lik inntekt i alle månedene definert i "GENERER X MND TILBAKE I TID")
-- Legg inn opptjening start slutt (valgfritt)
 
-Gå videre til seksjonen for "Sykmelding"
 
 
 
 <img width="1558" height="391" alt="Skjermbilde 2025-10-13 kl  16 10 14" src="https://github.com/user-attachments/assets/28e16993-beb0-4c7b-8010-8691c8a67d26" />
 
 
+Deretter går du til seksjonen for sykmelding:
 
-Legg inn en eller flere perioder sykmeldingen skal gjelde for.
+Legg inn en eller flere perioder som sykmeldingen gjelder for.
 
 Klikk på "Videre"
 
@@ -188,35 +192,33 @@ Klikk på "Videre"
 
 
 
-Velg milj Q1 og Q2 og klikk på opprettet.
+Velg miljøene Q1 og Q2, og klikk «Opprett».
 
 
-Sjekk at testpersonene opprettes ok.
+Sjekk at testpersonene er opprettet som forventet.
 
 
 
 ## Sende sykmelding til arbeidsgiver
-- URL: https://www.ekstern.dev.nav.no/syk/sykefravaer
-- Logg på med "Ditt sykefravær" med "TestID på høyt nivå" og legg inn fnr for den sykmeldte du har opprettet i Dolly
-- Hent opp sykmeldingen, fyll ut eventuelle egenmeldingsdager, hent opp riktig arbeidsgiver og send sykmelding
-- Sykmeldingen kan hentes via API
+- Gå til [Ditt sykefravær](https://www.ekstern.dev.nav.no/syk/sykefravaer)
+- Logg inn med “TestID på høyt nivå” og legg inn fødselsnummer for den sykmeldte du har opprettet i Dolly.
+- Finn sykmeldingen, fyll ut eventuelle egenmeldingsdager, velg riktig arbeidsgiver og send sykmeldingen
+- Sykmeldingen kan nå hentes via API.
 
 
 
 
 ## Opprette søknad
-- Når du har sendt sykmelding til arbeidsgiver opprettes det automatisk en søknad på "Ditt sykefravær"
-- Hent opp søknaden og fyll den ut
-- Søknaden sendes til arbeidsgiver og dersom egenmeldingsdager + sykmeldingsperiode overstiger 16 dager, sendes/tilgjengliggjøres det en forespørsel om inntektsmelding
-- Søknaden kan hentes via API
+- Når sykmelding er sendt til arbeidsgiver, opprettes det automatisk en søknad i «Ditt sykefravær».
+- Hent søknaden, fyll den ut og send den til arbeidsgiver.
+- Dersom sykmeldingsperioden + egenmeldingsdager overstiger 16 dager, opprettes det en forespørsel om inntektsmelding.
+- Søknaden kan nå hentes via API
 - Forespørselen kan hentes via API og besvares med innsending av inntektsmeling via API.
 
 
 
 
 ## Se/sjekke forespørsel på Nav.no
-Du kan sjekke at det ligger en forespørsel på nav.no ved å logge deg inn på arbeidsgiversiden på nav.no.
-- URL:https://arbeidsgiver.ekstern.dev.nav.no/min-side-arbeidsgiver/
-- Logg på med "TestId på nivå høyt" og legg inn fnr for daglig leder
-- Forespørselen ligger tilgjengelig i saksoversikten
+- Logg inn som arbeidsgiver (fnr daglig leder) [Min side arbeidsgiver](https://arbeidsgiver.ekstern.dev.nav.no/min-side-arbeidsgiver) med “TestID på høyt nivå”.
+- Forespørselen skal være synlig i saksoversikten.
 
