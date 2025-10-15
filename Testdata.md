@@ -64,7 +64,7 @@ Dolly: klikk «Finn person» og velg «Søk i Tenor (Test-Norge)».
 
 
 
-<img width="1658" height="513" alt="Skjermbilde 2025-10-13 kl  08 14 21" src="https://github.com/user-attachments/assets/00dc60e8-d592-4279-9dc5-0a5d8f11a933" />
+<img width=80% height=80% alt="Skjermbilde 2025-10-13 kl  08 14 21" src="https://github.com/user-attachments/assets/00dc60e8-d592-4279-9dc5-0a5d8f11a933" />
 
 
 
