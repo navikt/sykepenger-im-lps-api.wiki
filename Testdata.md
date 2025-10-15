@@ -19,7 +19,7 @@ For å holde orden kan det være lurt å gruppere testpersonene du oppretter:
 
 
 
-<img width="964" height="359" alt="Skjermbilde 2025-10-13 kl  07 32 56" src="https://github.com/user-attachments/assets/1aab5c7f-de57-4cc7-b5cd-2dcf365c08bb" width=50% height=50%/>
+<img width="964" height="359" alt="Skjermbilde 2025-10-13 kl  07 32 56" src="https://github.com/user-attachments/assets/1aab5c7f-de57-4cc7-b5cd-2dcf365c08bb">
 
 - Klikk «Ny gruppe», gi den et navn og beskriv formålet.
 - Klikk «Opprett og gå til gruppe».
