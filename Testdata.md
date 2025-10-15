@@ -56,7 +56,7 @@ For at testarbeidsgiveren skal fungere med NAVs applikasjoner:
 
 
 
-<img width="1217" height="332" alt="Skjermbilde 2025-10-13 kl  07 41 23" src="https://github.com/user-attachments/assets/6bd3073c-6c23-414b-941e-751f41fcba39" />
+<img width=80% height=80% alt="Skjermbilde 2025-10-13 kl  07 41 23" src="https://github.com/user-attachments/assets/6bd3073c-6c23-414b-941e-751f41fcba39" />
 
 
 
