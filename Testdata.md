@@ -56,7 +56,7 @@ For at testarbeidsgiveren skal fungere med NAVs applikasjoner:
 
 
 
-<img width=80% height=80% alt="Skjermbilde 2025-10-13 kl  07 41 23" src="https://github.com/user-attachments/assets/6bd3073c-6c23-414b-941e-751f41fcba39" />
+<img width=100% height=100% alt="Skjermbilde 2025-10-13 kl  07 41 23" src="https://github.com/user-attachments/assets/6bd3073c-6c23-414b-941e-751f41fcba39" />
 
 
 
@@ -64,7 +64,7 @@ Dolly: klikk «Finn person» og velg «Søk i Tenor (Test-Norge)».
 
 
 
-<img width=80% height=80% alt="Skjermbilde 2025-10-13 kl  08 14 21" src="https://github.com/user-attachments/assets/00dc60e8-d592-4279-9dc5-0a5d8f11a933" />
+<img width=100% height=100% alt="Skjermbilde 2025-10-13 kl  08 14 21" src="https://github.com/user-attachments/assets/00dc60e8-d592-4279-9dc5-0a5d8f11a933" />
 
 
 
