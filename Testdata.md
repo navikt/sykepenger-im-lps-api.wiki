@@ -188,11 +188,7 @@ Legg inn en eller flere perioder som sykmeldingen gjelder for.
 
 Klikk på "Videre"
 
-
-
-<img width="1558" height="1081" alt="Skjermbilde 2025-10-13 kl  16 14 54" src="https://github.com/user-attachments/assets/4daa0dfc-5597-
-4869-aa94-7560da939bc8" />
-
+<img width="1558" height="1081" alt="Skjermbilde 2025-10-13 kl  16 14 54" src="https://github.com/user-attachments/assets/51ddbee9-66cb-4488-887c-2de9cc8ea2ff" />
 
 
 
