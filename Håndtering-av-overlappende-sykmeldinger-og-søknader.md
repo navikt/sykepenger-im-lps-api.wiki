@@ -45,7 +45,7 @@ I stedet deler vi (splitter) den nye sykmeldingen i flere perioder slik at:
 ## Hvorfor gjør vi dette?
 
 Håndteringen av overlappende perioder skal sikre at:
-- det ikke behandles samme periode to ganger
+- samme periode ikke behandles to ganger
 - vedtak fattes på riktig medisinsk grunnlag
 - periodene behandles i korrekt rekkefølge
 - saksbehandlingen kan automatiseres der det er mulig
