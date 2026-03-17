@@ -19,7 +19,7 @@ For å holde orden kan det være lurt å gruppere testpersonene du oppretter:
 
 
 
-<img width="964" height="359" alt="Skjermbilde 2025-10-13 kl  07 32 56" src="https://github.com/user-attachments/assets/1aab5c7f-de57-4cc7-b5cd-2dcf365c08bb">
+<img width="964" alt="Skjermbilde 2025-10-13 kl  07 32 56" src="https://github.com/user-attachments/assets/1aab5c7f-de57-4cc7-b5cd-2dcf365c08bb">
 
 - Klikk «Ny gruppe», gi den et navn og beskriv formålet.
 - Klikk «Opprett og gå til gruppe».
@@ -41,7 +41,7 @@ Hvis dere ikke allerede har en arbeidsgiver å teste med i Altinn, kan dere hent
 - Autentiser deg i Altinn og finn organisasjonsnummeret for underenheten — dette er arbeidsgiveren dere knytter testsykmeldte til i Dolly.
 
 
-<img width="981" height="394" alt="Skjermbilde 2025-10-03 kl  08 49 08" src="https://github.com/user-attachments/assets/c497a7a6-1735-4888-938a-776418a11c22" />
+<img width="981"  alt="Skjermbilde 2025-10-03 kl  08 49 08" src="https://github.com/user-attachments/assets/c497a7a6-1735-4888-938a-776418a11c22" />
 
 
 
@@ -80,7 +80,7 @@ Huk av personen og klikk «Importer 1 valgt person».
 
 
 
-<img width="1578" height="550" alt="Skjermbilde 2025-10-13 kl  08 19 17" src="https://github.com/user-attachments/assets/3ae8d70c-d710-4bde-9e27-66e12bd242dc" />
+<img width="1578" alt="Skjermbilde 2025-10-13 kl  08 19 17" src="https://github.com/user-attachments/assets/3ae8d70c-d710-4bde-9e27-66e12bd242dc" />
 
 
 
@@ -88,7 +88,7 @@ Knytt personen til gruppen du opprettet, og klikk «Videre».
 
 
 
-<img width="1448" height="1232" alt="Skjermbilde 2025-10-13 kl  08 21 04" src="https://github.com/user-attachments/assets/59aabd58-beef-4253-b4d2-16c673c49a1e" />
+<img width="1448"  alt="Skjermbilde 2025-10-13 kl  08 21 04" src="https://github.com/user-attachments/assets/59aabd58-beef-4253-b4d2-16c673c49a1e" />
 
 
 
@@ -96,7 +96,7 @@ Kryss av “Har arbeidsforhold” under «Arbeid og inntekt», og klikk «Videre
 
 
 
-<img width="1578" height="738" alt="Skjermbilde 2025-10-13 kl  08 23 55" src="https://github.com/user-attachments/assets/8eccaac8-48b0-4d3d-8644-6542155cd2f5" />
+<img width="1578" alt="Skjermbilde 2025-10-13 kl  08 23 55" src="https://github.com/user-attachments/assets/8eccaac8-48b0-4d3d-8644-6542155cd2f5" />
 
 
 
@@ -104,7 +104,7 @@ Under «Arbeidsforhold» velger du “Skriv inn org.nr” og oppgir underenheten
 
 
 
-<img width="1567" height="738" alt="Skjermbilde 2025-10-13 kl  08 27 23" src="https://github.com/user-attachments/assets/b8a0e6a3-b800-47ee-9322-3abe43e70ef0" />
+<img width="1567"  alt="Skjermbilde 2025-10-13 kl  08 27 23" src="https://github.com/user-attachments/assets/b8a0e6a3-b800-47ee-9322-3abe43e70ef0" />
 
 
 
@@ -113,7 +113,7 @@ Huk av for miljøene Q1 og Q2, og trykk «Importer og opprett».
 
 
 
-<img width="1567" height="607" alt="Skjermbilde 2025-10-13 kl  08 29 00" src="https://github.com/user-attachments/assets/1f0dc9e8-d712-4a95-8003-45ff0e96d783" />
+<img width="1567" alt="Skjermbilde 2025-10-13 kl  08 29 00" src="https://github.com/user-attachments/assets/1f0dc9e8-d712-4a95-8003-45ff0e96d783" />
 
 
 
@@ -125,7 +125,7 @@ Nå kan du opprette testpersoner som sykmeldte:
 
 
 
-<img width="1574" height="916" alt="Skjermbilde 2025-10-13 kl  11 02 00" src="https://github.com/user-attachments/assets/2626e323-9d04-4b3c-8fcb-987491f38a3f" />
+<img width="1574" alt="Skjermbilde 2025-10-13 kl  11 02 00" src="https://github.com/user-attachments/assets/2626e323-9d04-4b3c-8fcb-987491f38a3f" />
 
 
 
@@ -139,7 +139,7 @@ Nå kan du opprette testpersoner som sykmeldte:
 
 
 
-<img width="989" height="812" alt="Skjermbilde 2025-10-13 kl  13 57 04" src="https://github.com/user-attachments/assets/9cf82396-1097-486d-b607-0dd9358a8637" />
+<img width="989" alt="Skjermbilde 2025-10-13 kl  13 57 04" src="https://github.com/user-attachments/assets/9cf82396-1097-486d-b607-0dd9358a8637" />
 
 
 
@@ -154,7 +154,7 @@ Klikk på "Videre"
 
 
 
-<img width="1559" height="982" alt="Skjermbilde 2025-10-13 kl  14 00 36" src="https://github.com/user-attachments/assets/47e034a1-0fa9-4b19-a865-60cd1ca8ec2c" />
+<img width="1159" alt="Skjermbilde 2025-10-13 kl  14 00 36" src="https://github.com/user-attachments/assets/47e034a1-0fa9-4b19-a865-60cd1ca8ec2c" />
 
 
 
@@ -164,7 +164,7 @@ Gå til seksjonen for "A-ordningen (Inntektstub)"
 
 
 
-<img width="1558" height="649" alt="Skjermbilde 2025-10-13 kl  16 08 03" src="https://github.com/user-attachments/assets/dea05bca-889f-4b37-89d0-321f6c03bdfd" />
+<img width="1158" alt="Skjermbilde 2025-10-13 kl  16 08 03" src="https://github.com/user-attachments/assets/dea05bca-889f-4b37-89d0-321f6c03bdfd" />
 
 
 Under «A-ordningen (Inntektstub)»:
@@ -179,7 +179,7 @@ Under «A-ordningen (Inntektstub)»:
 
 
 
-<img width="1558" height="391" alt="Skjermbilde 2025-10-13 kl  16 10 14" src="https://github.com/user-attachments/assets/28e16993-beb0-4c7b-8010-8691c8a67d26" />
+<img width="1158" alt="Skjermbilde 2025-10-13 kl  16 10 14" src="https://github.com/user-attachments/assets/28e16993-beb0-4c7b-8010-8691c8a67d26" />
 
 
 Deretter går du til seksjonen for sykmelding:
@@ -188,7 +188,7 @@ Legg inn en eller flere perioder som sykmeldingen gjelder for.
 
 Klikk på "Videre"
 
-<img width="1558" height="1081" alt="Skjermbilde 2025-10-13 kl  16 14 54" src="https://github.com/user-attachments/assets/51ddbee9-66cb-4488-887c-2de9cc8ea2ff" />
+<img width="1158" alt="Skjermbilde 2025-10-13 kl  16 14 54" src="https://github.com/user-attachments/assets/51ddbee9-66cb-4488-887c-2de9cc8ea2ff" />
 
 
 
