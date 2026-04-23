@@ -6,4 +6,4 @@
 | Inntektsmelding | ✅ | ✅ |
 | Dialogporten | ✅ | ✅ |
 | Sykmelding visuell kopi (PDF) | ✅ | ✅ |
-| Søknad visuell kopi (PDF) | ✅ | ❌ |
+| Søknad visuell kopi (PDF) | ✅ | ✅ |
