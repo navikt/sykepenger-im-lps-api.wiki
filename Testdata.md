@@ -220,5 +220,8 @@ Sjekk at testpersonene er opprettet som forventet.
 
 ## Se/sjekke forespørsel på Nav.no
 - Logg inn som arbeidsgiver (fnr daglig leder) [Min side arbeidsgiver](https://arbeidsgiver.ekstern.dev.nav.no/min-side-arbeidsgiver) med “TestID på høyt nivå”.
-- Forespørselen skal være synlig i saksoversikten.
+- Forespørselen skal være synlig i saksoversikten. 
 
+## Sende inn / hente inntektsmeldinger
+- Du kan følge oppskriften over for å se / sjekke forespørsel på Nav.no og så besvare / sende inn inntektsmelding manuelt via skjemaet. 
+Den manuelt innsendte inntektsmeldingen blir tilgjengelig for uthenting via API. 
