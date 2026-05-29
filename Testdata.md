@@ -185,6 +185,7 @@ Under «A-ordningen (Inntektstub)»:
 Deretter går du til seksjonen for sykmelding:
 
 Legg inn en eller flere perioder som sykmeldingen gjelder for.
+OBS! Det kan være lurt å legge inn et sykefravær litt tilbake i tid. Dette fordi evt søknad om sykepenger først blir opprettet i etterkant av sykefraværet.  
 
 Klikk på "Videre"
 
