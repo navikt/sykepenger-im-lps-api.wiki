@@ -6,12 +6,14 @@
 Team Dolly legger organisasjonsnummeret inn i en tabell i Dolly som er koblet til Altinn.
 
 2. Når du har fått bekreftelse på at organisasjonsnummeret er registrert, må den som er ansvarlig for Altinn (eller en delegert person) logge seg inn på Altinn og gi hver relevant ansatt eller konsulent tilgang til tjenesten Dolly: 
-Velg Tilgangsstyring og Brukere
 
-Opprett bruker eller velg en eksisterende og i åpen personvisning velg Enkelttjenester
-og + Gi fullmakt , og søk etter tjeneste Dolly.
+Velg `Tilgangsstyring` og `Brukere`
 
-Når denne er funnet -> + Gi fullmakt en gang til, og Gi fullmakt en gang til. Resultatet skal se slik ut:
+Opprett bruker eller velg en eksisterende og i åpen personvisning velg `Enkelttjenester`
+og `+ Gi fullmakt` , og søk etter tjeneste Dolly.
+
+Når denne er funnet -> `+ Gi fullmakt` en gang til, og `Gi fullmakt` en gang til. Resultatet skal se slik ut:
+
 <img width="987" height="209" alt="image (2)" src="https://github.com/user-attachments/assets/77b009c6-3c32-423e-a193-74a641d68a29" />
 
 3. Logg inn i [Dolly](https://dolly.ekstern.dev.nav.no/login) (innlogging med BankID).
