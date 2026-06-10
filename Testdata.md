@@ -5,7 +5,9 @@
 
 Team Dolly legger organisasjonsnummeret inn i en tabell i Dolly som er koblet til Altinn.
 
-2. Når du har fått bekreftelse på at organisasjonsnummeret er registrert, må den som er ansvarlig for Altinn (eller en delegert person) logge seg inn på Altinn og gi hver relevant ansatt eller konsulent tilgang til tjenesten Dolly: 
+2. Når du har fått bekreftelse på at organisasjonsnummeret er registrert, må den som er ansvarlig for Altinn (eller en delegert person) logge seg inn på Altinn og gi hver relevant ansatt eller konsulent tilgang til tjenesten Dolly.
+
+(Altinn lar deg velge "Hvem vil du bruke Altinn på vegne av", og det er orgnummer som Dolly har gitt tilgang for som skal benyttes.)
 
 Velg `Tilgangsstyring` og `Brukere`
 
