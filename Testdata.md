@@ -83,7 +83,7 @@ Skriv inn fødselsnummer/D-nummer og klikk «Gå til treff».
 
 
 
-< img width=100% height=100% alt="Skjermbilde 2025-10-13 kl  08 17 34" src="https://github.com/user-attachments/assets/7cbcb27a-916b-4cf7-83fa-774f4dfef074" />
+<img width=100% height=100% alt="Skjermbilde 2025-10-13 kl  08 17 34" src="https://github.com/user-attachments/assets/7cbcb27a-916b-4cf7-83fa-774f4dfef074" />
 
 
 
